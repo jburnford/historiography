@@ -152,6 +152,7 @@ def main():
         'reviews': (report.get('crossref_slice_reviews_review_nodes_added', 0)
                     + report.get('crossref_recent_book_reviews_review_nodes_added', 0)),
         'recent_books': report.get('crossref_recent_books_nodes_added', 0),   # Crossref books of 2016-2026 (2026-11-26)
+        'historian_name_books': report.get('historian_name_books_nodes_added', 0),   # by printed name of one key (2026-12-02)
         'lc_books': (report.get('review_books_lc_book_nodes_added', 0) + report.get('lc_authority_books_nodes_added', 0)
                      + report.get('lc_note_books_nodes_added', 0)),
         'prize_works': sum(v for k, v in report.get('prizes', {}).items() if k.startswith('prize_work_nodes_added')),
@@ -171,7 +172,7 @@ def main():
         linked_by_route=pairs(f"""SELECT CASE
                 WHEN source LIKE 'author-works:%' OR source = 'openalex' THEN 'profiles'
                 WHEN source = 'qwen-links' THEN 'model'
-                WHEN source LIKE 'work-people:%' OR source LIKE 'name-only%' OR source IN ('scored-links', 'classified-links', 'same-work') THEN 'printed'
+                WHEN source LIKE 'work-people:%' OR source LIKE 'name-only%' OR source LIKE 'historian-name-books:%' OR source IN ('scored-links', 'classified-links', 'same-work') THEN 'printed'
                 WHEN source = 'lc' OR source LIKE 'lc-%' OR source LIKE 'jstor-matched%' OR source LIKE 'edition-roles%' THEN 'lc'
                 ELSE 'other' END r, count(*) FROM '{G}/authored.parquet' WHERE evidence = 'linked' GROUP BY 1 ORDER BY 2 DESC"""),
         works_credited={r: n for r, n in db.execute(f"""SELECT w.resolution <> 'unkeyed', count(*) FROM wk w
