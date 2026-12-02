@@ -1,0 +1,257 @@
+{
+ "Q1 pool (probe labelling queue)": 31960,
+ "strata: pool size": {
+  "unique-no-fact": 4685,
+  "career-publisher-only": 18766,
+  "old-phd-only": 8509
+ },
+ "strata: drawn": {
+  "unique-no-fact": 120,
+  "career-publisher-only": 50,
+  "old-phd-only": 30
+ },
+ "seed": 2026120203,
+ "(a) coverage: DOIs found in OpenAlex (of 200)": 200,
+ "(b) evidence OpenAlex gives for the printed author (of 200)": {
+  "authorship_under_the_printed_name": 195,
+  "authorship_with_openalex_author_id": 165,
+  "orcid_deposited_on_the_book": 8,
+  "orcid_on_author_profile_or_authorship": 88,
+  "institution_on_the_book_authorship": 24,
+  "author_profile_with_dated_affiliations": 130,
+  "author_profile_works_count_median": 60
+ },
+ "graph side (sampled keys)": {
+  "keys": 194,
+  "with_orcid_anchor": 19,
+  "with_credited_works_carrying_doi_or_openalex_id": 96,
+  "with_institution_facts": 95,
+  "books_whose_key_works_were_found_in_openalex": 94
+ },
+ "(c) classes, main rule": {
+  "no usable evidence": 141,
+  "confirmed": 52,
+  "refuted": 7
+ },
+ "(c) classes by stratum, main rule": {
+  "unique-no-fact": {
+   "no usable evidence": 92,
+   "confirmed": 25,
+   "refuted": 3
+  },
+  "career-publisher-only": {
+   "no usable evidence": 22,
+   "confirmed": 24,
+   "refuted": 4
+  },
+  "old-phd-only": {
+   "no usable evidence": 27,
+   "confirmed": 3
+  }
+ },
+ "(c) classes, dated-C2 variant": {
+  "no usable evidence": 149,
+  "confirmed": 44,
+  "refuted": 7
+ },
+ "(c) classes by stratum, dated-C2 variant": {
+  "unique-no-fact": {
+   "no usable evidence": 96,
+   "confirmed": 21,
+   "refuted": 3
+  },
+  "career-publisher-only": {
+   "no usable evidence": 26,
+   "confirmed": 20,
+   "refuted": 4
+  },
+  "old-phd-only": {
+   "no usable evidence": 27,
+   "confirmed": 3
+  }
+ },
+ "(c) main-rule basis (first fact)": {
+  "author-id-only": 105,
+  "authorship-without-author-id": 30,
+  "C3-institution-dated": 2,
+  "C2-shared-works": 43,
+  "R2-orcid-on-key-works-differs": 2,
+  "C1-orcid": 5,
+  "R1-orcid-conflict": 4,
+  "no-authorship-under-name": 5,
+  "C3-institution-undated": 2,
+  "R3-dated-employment-elsewhere": 1,
+  "R1-suppressed": 1
+ },
+ "hand check (40): main-rule class / person": {
+  "confirmed/n": 2,
+  "confirmed/y": 18,
+  "no usable evidence/n": 4,
+  "no usable evidence/u": 2,
+  "no usable evidence/y": 7,
+  "refuted/n": 7
+ },
+ "hand check (40): dated-C2 class / person": {
+  "confirmed/y": 16,
+  "no usable evidence/n": 6,
+  "no usable evidence/u": 2,
+  "no usable evidence/y": 9,
+  "refuted/n": 7
+ },
+ "hand check: web page / graph facts": {
+  "web": 7,
+  "graph": 33
+ },
+ "requests: runs": [
+  {
+   "run": 1,
+   "note": "first fetch run (all lookups); recorded from the run output",
+   "requests": 460,
+   "by_kind": {
+    "work-doi": 200,
+    "author": 164,
+    "key-works": 96
+   },
+   "cache_hits": 4,
+   "cost_usd_headers": 0.0096,
+   "budget_before": {
+    "daily_used_usd": 0,
+    "credits_used": 0
+   },
+   "budget_after": {
+    "daily_used_usd": 0.0096,
+    "credits_used": 96
+   }
+  },
+  {
+   "run": 2,
+   "note": "re-run after the name-order fix: all from cache",
+   "requests": 0,
+   "cache_hits": 464,
+   "cost_usd_headers": 0.0,
+   "budget_after": {
+    "daily_budget_usd": 1,
+    "daily_used_usd": 0.0096,
+    "daily_remaining_usd": 0.9904,
+    "prepaid_remaining_usd": 0,
+    "credits_used": 96,
+    "credits_remaining": 9904,
+    "endpoint_costs_usd": {
+     "singleton": 0,
+     "list": 0.0001,
+     "search": 0.001,
+     "search_rerank": 0.002,
+     "rerank_extra": 0.001,
+     "content": 0.01,
+     "semantic": 0.001,
+     "text": 0.01
+    }
+   }
+  }
+ ],
+ "full-run estimate: requests and cost": {
+  "all Q1": {
+   "books": 31960,
+   "distinct_keys": 13804,
+   "singleton_requests": 58167,
+   "list_requests": 6831,
+   "credits": 6831,
+   "cost_usd": 0.68,
+   "hours_at_4_per_second": 4.5
+  },
+  "Q1 without old-PhD-only keys": {
+   "books": 23451,
+   "distinct_keys": 10095,
+   "singleton_requests": 42681,
+   "list_requests": 4995,
+   "credits": 4995,
+   "cost_usd": 0.5,
+   "hours_at_4_per_second": 3.3
+  }
+ },
+ "full-run estimate: note": "singletons (work by DOI, author profile) cost 0; the key-works check is one list request per key with credited works (1 credit = $0.0001); daily allowance 10,000 credits = $1; per-book and per-key request rates from the pilot",
+ "full-run estimate: yield": {
+  "cls": {
+   "confirm_rate_by_stratum": {
+    "unique-no-fact": 0.20833333333333334,
+    "career-publisher-only": 0.48,
+    "old-phd-only": 0.1
+   },
+   "refute_rate_by_stratum": {
+    "unique-no-fact": 0.025,
+    "career-publisher-only": 0.08,
+    "old-phd-only": 0.0
+   },
+   "confirmed_all_q1": 10835,
+   "confirmed_without_old_phd_keys": 9984,
+   "refuted_all_q1": 1618,
+   "confirmed_by_year_all_q1": {
+    "2016": 945,
+    "2017": 1623,
+    "2018": 1325,
+    "2019": 928,
+    "2020": 964,
+    "2021": 924,
+    "2022": 922,
+    "2023": 964,
+    "2024": 1021,
+    "2025": 1017,
+    "2026": 203
+   },
+   "confirmed_by_year_without_old_phd_keys": {
+    "2016": 884,
+    "2017": 1539,
+    "2018": 1240,
+    "2019": 852,
+    "2020": 876,
+    "2021": 840,
+    "2022": 836,
+    "2023": 872,
+    "2024": 929,
+    "2025": 929,
+    "2026": 186
+   }
+  },
+  "cls_dated_c2": {
+   "confirm_rate_by_stratum": {
+    "unique-no-fact": 0.175,
+    "career-publisher-only": 0.4,
+    "old-phd-only": 0.1
+   },
+   "refute_rate_by_stratum": {
+    "unique-no-fact": 0.025,
+    "career-publisher-only": 0.08,
+    "old-phd-only": 0.0
+   },
+   "confirmed_all_q1": 9177,
+   "confirmed_without_old_phd_keys": 8326,
+   "refuted_all_q1": 1618,
+   "confirmed_by_year_all_q1": {
+    "2016": 798,
+    "2017": 1367,
+    "2018": 1119,
+    "2019": 787,
+    "2020": 818,
+    "2021": 784,
+    "2022": 783,
+    "2023": 819,
+    "2024": 867,
+    "2025": 863,
+    "2026": 172
+   },
+   "confirmed_by_year_without_old_phd_keys": {
+    "2016": 737,
+    "2017": 1283,
+    "2018": 1034,
+    "2019": 711,
+    "2020": 731,
+    "2021": 700,
+    "2022": 698,
+    "2023": 728,
+    "2024": 775,
+    "2025": 775,
+    "2026": 155
+   }
+  }
+ }
+}
