@@ -92,9 +92,32 @@ claim to `established`. The build already writes one edge per relation, so the m
 the status raises change the tier of ~137k claims. Owner's decision; a version without the raises, or without the
 crossref-orcid pairs, is easy to cut.
 
-## Not run (second pass)
-- `key_repository_advisor_career.py`: needs the LC authority parquet on /mnt/e (offline).
-- `link_work_people.py recheck-cited` on the 3 new authors rows: needs /mnt/e.
+## Second pass, 2026-12-02 (E: mounted)
+
+**recheck-cited** (`link_work_people.py recheck-cited`, on the 2026-11-27 build): `data/graph/cited-works/authors.csv.gz`
+stays 316,829 rows; 1,306 rows change, all `possible` rows: 323 become `none` (250 only-date-excluded, 73
+only-name-excluded) and 983 keep `possible` with fewer candidates. More than the 3 unrechecked rows change because the
+check now reads the 11-27 build (life dates and facts of keys added since the last recheck). States: possible
+24,473 → 24,150, none 198,196 → 198,519; exact/linked unchanged. Counts by source/role in the run's output (lc main
+480 changed, openalex author 745, lc editor 60, lc added 16, lc resp 5).
+
+**key_repository_advisor_career.py** (`03-repository-advisor-career/`: raw proposal, candidates, review queue, run log,
+merge-guard.json). It runs on all 1,045 source-only supervisor keys, not just this round's: 23 joined, 4 several pass,
+214 no employer fact agrees, 99 no institution, 705 no named candidate. 36 supervisor keys were minted on 2026-11-27
+(the Mexico-only ones held). Split (dry-run on the cache at seq 6,205,167, in this order, no rejects, no stderr:
+6,205,167 → 6,205,192; merge guard: 20/20 merges pass, 0 held):
+
+| file | events | what |
+| --- | --- | --- |
+| `03a-advisor-career-this-round.json` | 8 merges | 11-27 supervisor keys → Vicedo (2 keys), Levere (2), Dacome, Krementsov, Mazumdar, Alexander Jones (all Toronto employment) |
+| `03b-advisor-career-weak-employer.json` | 2 merges | the employer fact names another institution: Ogilvie (Oklahoma Baptist University for University of Oklahoma), Lightman (York University (Toronto, Ont.) for University of Toronto): place words, not the institution; identity plausible, evidence weak |
+| `03c-advisor-career-earlier-rounds.json` | 10 merges, 5 status | supervisor keys of earlier rounds (Vipond, Gilmore, Brownlie, Mapstone, Yasmin Khan and same-person supervisor spellings) |
+
+Left out: the script's two `status provisional, held for review` ops on p-143 (Bill Waiser) and p-290697 (William
+Waiser): the pair is a nickname match, never a merge, and applying the op would demote p-143. Also in its
+review-queue.json: Ma, John and Smith, Mark (several candidates).
+
+## Still to do
 - After the next build (they read build/graph): `key_thesis_twins.py`, `key_split_dissertation_works.py`,
   `key_career_merges.py`; then rebuild and `graph_explorer.py build`.
 - `02-published-as`: not hand-checked.
