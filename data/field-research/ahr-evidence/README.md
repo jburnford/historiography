@@ -17,5 +17,5 @@ in 42 English-language journals whose footnotes were parsed from JSTOR; parsed n
 | [05 How much any two historians share](05-what-two-historians-share.md) | ready |
 | [06 Has the canon thinned?](06-has-the-canon-thinned.md) | ready; one audit outstanding |
 | [07 Students of the same supervisor](07-same-supervisor.md) | ready |
-| 08 New theory added, not swapped | not started; cohort cut to be redone by age at citation |
+| [08 Theory from outside history](08-theory-from-outside.md) | ready |
 | [09 Which names travel and which stay home](09-names-that-travel.md) | ready |
