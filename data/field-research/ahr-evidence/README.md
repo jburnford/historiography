@@ -14,8 +14,8 @@ in 42 English-language journals whose footnotes were parsed from JSTOR; parsed n
 | [02 The names that rose](02-rising-names.md) | ready |
 | [03 Thompson in Brazil](03-thompson-brazil.md) | ready; editions not yet verified |
 | [04 Two kinds of footnote record](04-two-footnote-records.md) | ready |
-| 05 How much any two historians share | waiting on rebuilt tables |
-| 06 Has the canon thinned? | waiting on rebuilt tables and matching audit |
+| [05 How much any two historians share](05-what-two-historians-share.md) | ready |
+| [06 Has the canon thinned?](06-has-the-canon-thinned.md) | ready; one audit outstanding |
 | [07 Students of the same supervisor](07-same-supervisor.md) | ready |
-| 08 New theory added, not swapped | waiting; cohort cut to be redone by age at citation |
-| 09 Which names travel and which stay home | waiting on size-matched test |
+| 08 New theory added, not swapped | not started; cohort cut to be redone by age at citation |
+| [09 Which names travel and which stay home](09-names-that-travel.md) | ready |
