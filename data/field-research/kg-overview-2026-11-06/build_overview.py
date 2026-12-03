@@ -152,7 +152,7 @@ def main():
         'reviews': (report.get('crossref_slice_reviews_review_nodes_added', 0)
                     + report.get('crossref_recent_book_reviews_review_nodes_added', 0)),
         'recent_books': report.get('crossref_recent_books_nodes_added', 0),   # Crossref books of 2016-2026 (2026-11-26)
-        'historian_name_books': report.get('historian_name_books_nodes_added', 0),   # by printed name of one key (2026-12-02)
+        'historian_name_books': report.get('historian_name_books_nodes_added', 0),   # by printed name of one key (2026-12-02; L3 by OpenAlex evidence 2026-12-03)
         'lc_books': (report.get('review_books_lc_book_nodes_added', 0) + report.get('lc_authority_books_nodes_added', 0)
                      + report.get('lc_note_books_nodes_added', 0)),
         'prize_works': sum(v for k, v in report.get('prizes', {}).items() if k.startswith('prize_work_nodes_added')),

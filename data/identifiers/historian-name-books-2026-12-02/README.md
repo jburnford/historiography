@@ -1,5 +1,9 @@
 # Historian-name books (2026-12-02): recent Crossref books by printed name into the linked layer. Nothing in the key log
 
+**Superseded counts (2026-12-03):** the builder now also writes class L3 and the refuted-pairs table, and writes
+`report.json` / `excluded.csv.gz` to `../historian-name-books-l3-2026-12-03/`. 16 L1 / L2 books of this round were
+removed there by hand check (L1 1,340, L2 2,041). The numbers below are this round's as loaded on 2026-12-02.
+
 **Result:** 3,397 Crossref books of 2016-2026 that the graph lacked, in `data/graph/crossref-historian-books.csv.gz`
 (one `doi:` node per book, one name credit each). They are the two classes the owner approved on 2026-12-02 from the
 historian-books probe (`data/identifiers/historian-books-probe-2026-12-02`): **L1 1,347** (of 1,399) and **L2 2,050**

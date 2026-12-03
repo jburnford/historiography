@@ -4,7 +4,7 @@ key log. Same pattern as scripts/crossref_recent_books.py; build_graph passes in
 
 Table (written by scripts/crossref_historian_books_table.py; round folder data/identifiers/historian-name-books-2026-12-02):
 - data/graph/crossref-historian-books.csv.gz  one row per book: `doi:` node key, title, subtitle, year, publisher, type,
-  ISBNs, printed authors / editors, the credited person key and its role (author / editor), class (L1 / L2), the
+  ISBNs, printed authors / editors, the credited person key and its role (author / editor), class (L1 / L2 / L3), the
   supporting fact, the printed name, alternates
 
 Classes (owner's approval of 2026-12-02, data/identifiers/historian-books-probe-2026-12-02):
@@ -12,6 +12,12 @@ Classes (owner's approval of 2026-12-02, data/identifiers/historian-books-probe-
       institutions in the printed affiliation, or a rare title word shared with its earlier titles)
   L2  unique full-name match, the name rare in Crossref (<= 10 works of 2016+, <= 1 ORCID); the key not resting on an
       old history PhD alone
+  L3  (approved 2026-12-03, data/identifiers/historian-name-books-l3-2026-12-03) unique full-name match without a fact
+      in the probe, confirmed by OpenAlex under the stricter dated-C2 rule (the key's ORCID, an ORCID on the key's works,
+      a shared OpenAlex author id with a key work of the 15 years before the book, or a matching institution); basis =
+      that evidence
+Refuted (book, key) pairs (data/graph/crossref-historian-books-refuted.csv.gz) are left out by the table builder; the
+loader does not read that table.
 
 What the loader does
 1. Each book: if its DOI or an alternate DOI already resolves to a work node (keyed since, or made by another layer),

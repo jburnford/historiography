@@ -61,6 +61,14 @@ def cmd_books(path):
         if (b['nclass'] == 'full' and b['cls'] == 'a' and not b['lastweek'] and not b['strong_support']
                 and not (b['rare_name'] and not b['phd_only'] and b['career'] != 'out')):
             books.append(dict({k: b[k] for k in keep}, stratum=stratum(b)))
+    # 2026-12-03: (book, key) pairs this probe has refuted (OpenAlex main rule + hand checks) never re-enter a queue
+    refuted = ROOT / 'data' / 'graph' / 'crossref-historian-books-refuted.csv.gz'
+    if refuted.exists():
+        gone = {(r['doi'][4:].lower(), k) for r in csv.DictReader(gzip.open(refuted, 'rt', encoding='utf-8'))
+                for k in (r['person'], r['probe_key'])}
+        n = len(books)
+        books = [b for b in books if (b['doi'].lower(), b['key']) not in gone]
+        print('refuted pairs left out:', n - len(books))
     books.sort(key=lambda b: (STRATUM_ORDER.index(b['stratum']), b['doi'].lower()))
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / 'books.json').write_text(json.dumps(books))
