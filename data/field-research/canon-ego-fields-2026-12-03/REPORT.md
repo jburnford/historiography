@@ -51,10 +51,20 @@ theses and articles alike. The top 100 as a whole is not losing its share of cit
   many identified people per thesis (55 against 103).
 - **The 2000–04 thesis list cannot carry a turnover claim.** Two random samples of 329 theses from
   2020–25 share only 55 of their top 100 names, so most of the apparent loss from that list is sampling.
-- **The old frames lost weight steadily.** Eleven names for class, gender and nation (E. P. Thompson,
-  Eric Hobsbawm, Joan Scott, Benedict Anderson, Ernest Gellner, Natalie Zemon Davis, Lawrence Stone,
-  Linda Colley, Lynn Hunt, Leonore Davidoff, Catherine Hall) went 96, 80, 64, 51, 52 per 10,000 in
-  theses and 70, 56, 58, 47, 39 in articles.
+- **The old frames lost ground in articles; in theses they mostly held.** Eleven names for class,
+  gender and nation (E. P. Thompson, Eric Hobsbawm, Joan Scott, Benedict Anderson, Ernest Gellner,
+  Natalie Zemon Davis, Lawrence Stone, Linda Colley, Lynn Hunt, Leonore Davidoff, Catherine Hall).
+  Their share of citations fell in both genres (theses 96, 80, 64, 51, 52 per 10,000; articles 77, 57,
+  56, 46, 43), but in theses most of that fall is longer recovered bibliographies: identified people
+  per thesis went 55, 82, 100, 105, 103. The share of theses citing at least one of the eleven was 27,
+  34, 37, 33, 34%, and the mean number cited per thesis 0.53, 0.65, 0.64, 0.53, 0.54. So there is no
+  decline from 2000–04, and a modest one from 2010–14 (when depth is constant). In articles depth is
+  steady (19–21 people) and the fall is real: articles citing at least one went 10.6, 8.5, 9.4, 8.1,
+  7.3%. (Corrected 2026-12-03 after review; the first wording read the thesis share as declining use.)
+
+**Reading the thesis shares below:** a per-citation share falls when bibliographies lengthen, even if
+as many theses cite the person. Share of theses citing, 2000–04 → 2020–25: Thompson 5.5 → 7.0%;
+Hobsbawm 7.3 → 7.4%; Joan Scott 7.0 → 5.9%; Anderson 8.8 → 11.6% (peak 17.2% in 2010–14).
 
 Thesis share per 10,000, 2000–04 → 2020–25: Foucault 17.6 → 16.0; Anderson 16.0 → 11.2; Hobsbawm
 13.2 → 7.2; Joan Scott 12.7 → 5.7; Thompson 9.9 → 6.8; Said 9.9 → 7.4; James C. Scott 6.6 → 10.6;
