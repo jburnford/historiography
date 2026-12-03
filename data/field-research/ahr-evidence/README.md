@@ -16,6 +16,6 @@ in 42 English-language journals whose footnotes were parsed from JSTOR; parsed n
 | [04 Two kinds of footnote record](04-two-footnote-records.md) | ready |
 | 05 How much any two historians share | waiting on rebuilt tables |
 | 06 Has the canon thinned? | waiting on rebuilt tables and matching audit |
-| 07 Students of the same supervisor | waiting on the title-matched test |
+| [07 Students of the same supervisor](07-same-supervisor.md) | ready |
 | 08 New theory added, not swapped | waiting; cohort cut to be redone by age at citation |
 | 09 Which names travel and which stay home | waiting on size-matched test |

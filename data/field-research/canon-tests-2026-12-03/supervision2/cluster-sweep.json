@@ -1,0 +1,1938 @@
+{
+ "reference": {
+  "half-B outcome, no cluster control (country, gap, same institution)": {
+   "pairs": 14537,
+   "supervisors": 1606,
+   "ratio": 4.711,
+   "ci": [
+    4.374,
+    5.057
+   ],
+   "ratio_sup_equal": 5.653,
+   "ci_sup_equal": [
+    5.297,
+    6.013
+   ],
+   "mean_sib": 0.02021,
+   "mean_ctl": 0.00429,
+   "diff": 0.01592,
+   "ci_diff": [
+    0.01454,
+    0.01724
+   ],
+   "top10pct_sup_pair_share": 0.532
+  }
+ },
+ "runs": [
+  {
+   "K": 50,
+   "seed": 0,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.339,
+    "same-institution non-siblings": 0.07,
+    "other-institution non-siblings, same country": 0.053
+   },
+   "cluster pair": {
+    "coverage": 0.996,
+    "all": {
+     "pairs": 14472,
+     "supervisors": 1603,
+     "ratio": 2.58,
+     "ci": [
+      2.454,
+      2.712
+     ],
+     "ratio_sup_equal": 2.953,
+     "ci_sup_equal": [
+      2.779,
+      3.145
+     ],
+     "mean_sib": 0.0202,
+     "mean_ctl": 0.00783,
+     "diff": 0.01237,
+     "ci_diff": [
+      0.0111,
+      0.01364
+     ],
+     "top10pct_sup_pair_share": 0.533
+    },
+    "same_cluster_siblings": {
+     "pairs": 4899,
+     "supervisors": 1055,
+     "ratio": 2.201,
+     "ci": [
+      2.084,
+      2.337
+     ],
+     "ratio_sup_equal": 2.338,
+     "ci_sup_equal": [
+      2.2,
+      2.485
+     ],
+     "mean_sib": 0.02962,
+     "mean_ctl": 0.01345,
+     "diff": 0.01616,
+     "ci_diff": [
+      0.01465,
+      0.01787
+     ],
+     "top10pct_sup_pair_share": 0.495
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9573,
+     "supervisors": 1270,
+     "ratio": 3.105,
+     "ci": [
+      2.9,
+      3.342
+     ],
+     "ratio_sup_equal": 3.85,
+     "ci_sup_equal": [
+      3.573,
+      4.152
+     ],
+     "mean_sib": 0.01539,
+     "mean_ctl": 0.00496,
+     "diff": 0.01043,
+     "ci_diff": [
+      0.00918,
+      0.01186
+     ],
+     "top10pct_sup_pair_share": 0.515
+    },
+    "without_flagged": {
+     "pairs": 14469,
+     "supervisors": 1602,
+     "ratio": 2.58,
+     "ci": [
+      2.464,
+      2.711
+     ],
+     "ratio_sup_equal": 2.954,
+     "ci_sup_equal": [
+      2.778,
+      3.126
+     ],
+     "mean_sib": 0.02021,
+     "mean_ctl": 0.00783,
+     "diff": 0.01238,
+     "ci_diff": [
+      0.01119,
+      0.01364
+     ],
+     "top10pct_sup_pair_share": 0.533
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.958,
+    "all": {
+     "pairs": 13932,
+     "supervisors": 1560,
+     "ratio": 2.258,
+     "ci": [
+      2.142,
+      2.392
+     ],
+     "ratio_sup_equal": 2.595,
+     "ci_sup_equal": [
+      2.448,
+      2.755
+     ],
+     "mean_sib": 0.02026,
+     "mean_ctl": 0.00897,
+     "diff": 0.01128,
+     "ci_diff": [
+      0.01005,
+      0.01261
+     ],
+     "top10pct_sup_pair_share": 0.538
+    },
+    "same_cluster_siblings": {
+     "pairs": 4671,
+     "supervisors": 1006,
+     "ratio": 1.946,
+     "ci": [
+      1.839,
+      2.073
+     ],
+     "ratio_sup_equal": 2.04,
+     "ci_sup_equal": [
+      1.915,
+      2.167
+     ],
+     "mean_sib": 0.02967,
+     "mean_ctl": 0.01525,
+     "diff": 0.01442,
+     "ci_diff": [
+      0.0129,
+      0.01617
+     ],
+     "top10pct_sup_pair_share": 0.498
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9261,
+     "supervisors": 1243,
+     "ratio": 2.671,
+     "ci": [
+      2.466,
+      2.874
+     ],
+     "ratio_sup_equal": 3.316,
+     "ci_sup_equal": [
+      3.057,
+      3.584
+     ],
+     "mean_sib": 0.01551,
+     "mean_ctl": 0.0058,
+     "diff": 0.0097,
+     "ci_diff": [
+      0.00836,
+      0.0111
+     ],
+     "top10pct_sup_pair_share": 0.52
+    },
+    "without_flagged": {
+     "pairs": 13929,
+     "supervisors": 1559,
+     "ratio": 2.258,
+     "ci": [
+      2.133,
+      2.385
+     ],
+     "ratio_sup_equal": 2.596,
+     "ci_sup_equal": [
+      2.457,
+      2.756
+     ],
+     "mean_sib": 0.02026,
+     "mean_ctl": 0.00897,
+     "diff": 0.01129,
+     "ci_diff": [
+      0.00992,
+      0.01263
+     ],
+     "top10pct_sup_pair_share": 0.537
+    }
+   }
+  },
+  {
+   "K": 100,
+   "seed": 0,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.236,
+    "same-institution non-siblings": 0.035,
+    "other-institution non-siblings, same country": 0.026
+   },
+   "cluster pair": {
+    "coverage": 0.985,
+    "all": {
+     "pairs": 14324,
+     "supervisors": 1591,
+     "ratio": 2.446,
+     "ci": [
+      2.336,
+      2.56
+     ],
+     "ratio_sup_equal": 2.729,
+     "ci_sup_equal": [
+      2.576,
+      2.884
+     ],
+     "mean_sib": 0.02022,
+     "mean_ctl": 0.00827,
+     "diff": 0.01195,
+     "ci_diff": [
+      0.0108,
+      0.01312
+     ],
+     "top10pct_sup_pair_share": 0.535
+    },
+    "same_cluster_siblings": {
+     "pairs": 3353,
+     "supervisors": 868,
+     "ratio": 1.959,
+     "ci": [
+      1.84,
+      2.091
+     ],
+     "ratio_sup_equal": 2.024,
+     "ci_sup_equal": [
+      1.896,
+      2.158
+     ],
+     "mean_sib": 0.03232,
+     "mean_ctl": 0.0165,
+     "diff": 0.01582,
+     "ci_diff": [
+      0.01397,
+      0.01783
+     ],
+     "top10pct_sup_pair_share": 0.486
+    },
+    "cross_cluster_siblings": {
+     "pairs": 10971,
+     "supervisors": 1354,
+     "ratio": 2.872,
+     "ci": [
+      2.711,
+      3.048
+     ],
+     "ratio_sup_equal": 3.369,
+     "ci_sup_equal": [
+      3.139,
+      3.612
+     ],
+     "mean_sib": 0.01652,
+     "mean_ctl": 0.00575,
+     "diff": 0.01077,
+     "ci_diff": [
+      0.00952,
+      0.01203
+     ],
+     "top10pct_sup_pair_share": 0.527
+    },
+    "without_flagged": {
+     "pairs": 14321,
+     "supervisors": 1590,
+     "ratio": 2.446,
+     "ci": [
+      2.338,
+      2.568
+     ],
+     "ratio_sup_equal": 2.73,
+     "ci_sup_equal": [
+      2.581,
+      2.886
+     ],
+     "mean_sib": 0.02022,
+     "mean_ctl": 0.00827,
+     "diff": 0.01196,
+     "ci_diff": [
+      0.01083,
+      0.0132
+     ],
+     "top10pct_sup_pair_share": 0.536
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.884,
+    "all": {
+     "pairs": 12846,
+     "supervisors": 1454,
+     "ratio": 2.056,
+     "ci": [
+      1.951,
+      2.164
+     ],
+     "ratio_sup_equal": 2.282,
+     "ci_sup_equal": [
+      2.154,
+      2.439
+     ],
+     "mean_sib": 0.02065,
+     "mean_ctl": 0.01004,
+     "diff": 0.01061,
+     "ci_diff": [
+      0.00941,
+      0.0119
+     ],
+     "top10pct_sup_pair_share": 0.549
+    },
+    "same_cluster_siblings": {
+     "pairs": 3009,
+     "supervisors": 775,
+     "ratio": 1.611,
+     "ci": [
+      1.5,
+      1.725
+     ],
+     "ratio_sup_equal": 1.675,
+     "ci_sup_equal": [
+      1.561,
+      1.793
+     ],
+     "mean_sib": 0.03247,
+     "mean_ctl": 0.02015,
+     "diff": 0.01232,
+     "ci_diff": [
+      0.01027,
+      0.01438
+     ],
+     "top10pct_sup_pair_share": 0.489
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9837,
+     "supervisors": 1231,
+     "ratio": 2.451,
+     "ci": [
+      2.291,
+      2.614
+     ],
+     "ratio_sup_equal": 2.892,
+     "ci_sup_equal": [
+      2.684,
+      3.122
+     ],
+     "mean_sib": 0.01703,
+     "mean_ctl": 0.00695,
+     "diff": 0.01009,
+     "ci_diff": [
+      0.00868,
+      0.01145
+     ],
+     "top10pct_sup_pair_share": 0.541
+    },
+    "without_flagged": {
+     "pairs": 12843,
+     "supervisors": 1453,
+     "ratio": 2.057,
+     "ci": [
+      1.947,
+      2.179
+     ],
+     "ratio_sup_equal": 2.283,
+     "ci_sup_equal": [
+      2.14,
+      2.419
+     ],
+     "mean_sib": 0.02066,
+     "mean_ctl": 0.01004,
+     "diff": 0.01061,
+     "ci_diff": [
+      0.00922,
+      0.01199
+     ],
+     "top10pct_sup_pair_share": 0.549
+    }
+   },
+   "cluster pair + title band + same institution": {
+    "coverage": 0.664,
+    "all": {
+     "pairs": 9658,
+     "supervisors": 1229,
+     "ratio": 1.976,
+     "ci": [
+      1.862,
+      2.09
+     ],
+     "ratio_sup_equal": 2.121,
+     "ci_sup_equal": [
+      1.967,
+      2.285
+     ],
+     "mean_sib": 0.01987,
+     "mean_ctl": 0.01005,
+     "diff": 0.00982,
+     "ci_diff": [
+      0.0084,
+      0.01121
+     ],
+     "top10pct_sup_pair_share": 0.548
+    },
+    "same_cluster_siblings": {
+     "pairs": 1945,
+     "supervisors": 588,
+     "ratio": 1.599,
+     "ci": [
+      1.478,
+      1.741
+     ],
+     "ratio_sup_equal": 1.649,
+     "ci_sup_equal": [
+      1.505,
+      1.785
+     ],
+     "mean_sib": 0.03214,
+     "mean_ctl": 0.0201,
+     "diff": 0.01204,
+     "ci_diff": [
+      0.00958,
+      0.01486
+     ],
+     "top10pct_sup_pair_share": 0.452
+    },
+    "cross_cluster_siblings": {
+     "pairs": 7713,
+     "supervisors": 1054,
+     "ratio": 2.231,
+     "ci": [
+      2.089,
+      2.387
+     ],
+     "ratio_sup_equal": 2.44,
+     "ci_sup_equal": [
+      2.244,
+      2.66
+     ],
+     "mean_sib": 0.01678,
+     "mean_ctl": 0.00752,
+     "diff": 0.00926,
+     "ci_diff": [
+      0.00792,
+      0.01072
+     ],
+     "top10pct_sup_pair_share": 0.543
+    },
+    "without_flagged": {
+     "pairs": 9655,
+     "supervisors": 1228,
+     "ratio": 1.976,
+     "ci": [
+      1.874,
+      2.099
+     ],
+     "ratio_sup_equal": 2.121,
+     "ci_sup_equal": [
+      1.973,
+      2.293
+     ],
+     "mean_sib": 0.01988,
+     "mean_ctl": 0.01006,
+     "diff": 0.00982,
+     "ci_diff": [
+      0.00843,
+      0.01124
+     ],
+     "top10pct_sup_pair_share": 0.549
+    }
+   }
+  },
+  {
+   "K": 200,
+   "seed": 0,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.175,
+    "same-institution non-siblings": 0.019,
+    "other-institution non-siblings, same country": 0.014
+   },
+   "cluster pair": {
+    "coverage": 0.961,
+    "all": {
+     "pairs": 13963,
+     "supervisors": 1548,
+     "ratio": 2.246,
+     "ci": [
+      2.156,
+      2.351
+     ],
+     "ratio_sup_equal": 2.521,
+     "ci_sup_equal": [
+      2.38,
+      2.667
+     ],
+     "mean_sib": 0.0204,
+     "mean_ctl": 0.00908,
+     "diff": 0.01132,
+     "ci_diff": [
+      0.0102,
+      0.0126
+     ],
+     "top10pct_sup_pair_share": 0.535
+    },
+    "same_cluster_siblings": {
+     "pairs": 2407,
+     "supervisors": 709,
+     "ratio": 1.749,
+     "ci": [
+      1.649,
+      1.862
+     ],
+     "ratio_sup_equal": 1.75,
+     "ci_sup_equal": [
+      1.639,
+      1.874
+     ],
+     "mean_sib": 0.03574,
+     "mean_ctl": 0.02043,
+     "diff": 0.0153,
+     "ci_diff": [
+      0.01327,
+      0.01748
+     ],
+     "top10pct_sup_pair_share": 0.472
+    },
+    "cross_cluster_siblings": {
+     "pairs": 11556,
+     "supervisors": 1389,
+     "ratio": 2.561,
+     "ci": [
+      2.421,
+      2.706
+     ],
+     "ratio_sup_equal": 3.053,
+     "ci_sup_equal": [
+      2.849,
+      3.264
+     ],
+     "mean_sib": 0.0172,
+     "mean_ctl": 0.00672,
+     "diff": 0.01048,
+     "ci_diff": [
+      0.00934,
+      0.01166
+     ],
+     "top10pct_sup_pair_share": 0.529
+    },
+    "without_flagged": {
+     "pairs": 13960,
+     "supervisors": 1547,
+     "ratio": 2.246,
+     "ci": [
+      2.156,
+      2.359
+     ],
+     "ratio_sup_equal": 2.522,
+     "ci_sup_equal": [
+      2.382,
+      2.665
+     ],
+     "mean_sib": 0.0204,
+     "mean_ctl": 0.00908,
+     "diff": 0.01132,
+     "ci_diff": [
+      0.01018,
+      0.01251
+     ],
+     "top10pct_sup_pair_share": 0.535
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.734,
+    "all": {
+     "pairs": 10672,
+     "supervisors": 1260,
+     "ratio": 1.862,
+     "ci": [
+      1.759,
+      1.971
+     ],
+     "ratio_sup_equal": 2.088,
+     "ci_sup_equal": [
+      1.953,
+      2.227
+     ],
+     "mean_sib": 0.02153,
+     "mean_ctl": 0.01156,
+     "diff": 0.00997,
+     "ci_diff": [
+      0.00852,
+      0.0114
+     ],
+     "top10pct_sup_pair_share": 0.559
+    },
+    "same_cluster_siblings": {
+     "pairs": 1849,
+     "supervisors": 534,
+     "ratio": 1.439,
+     "ci": [
+      1.331,
+      1.565
+     ],
+     "ratio_sup_equal": 1.492,
+     "ci_sup_equal": [
+      1.375,
+      1.62
+     ],
+     "mean_sib": 0.03651,
+     "mean_ctl": 0.02537,
+     "diff": 0.01114,
+     "ci_diff": [
+      0.00848,
+      0.01401
+     ],
+     "top10pct_sup_pair_share": 0.482
+    },
+    "cross_cluster_siblings": {
+     "pairs": 8823,
+     "supervisors": 1129,
+     "ratio": 2.122,
+     "ci": [
+      1.993,
+      2.269
+     ],
+     "ratio_sup_equal": 2.482,
+     "ci_sup_equal": [
+      2.3,
+      2.674
+     ],
+     "mean_sib": 0.01839,
+     "mean_ctl": 0.00867,
+     "diff": 0.00972,
+     "ci_diff": [
+      0.00823,
+      0.01119
+     ],
+     "top10pct_sup_pair_share": 0.552
+    },
+    "without_flagged": {
+     "pairs": 10672,
+     "supervisors": 1260,
+     "ratio": 1.862,
+     "ci": [
+      1.759,
+      1.971
+     ],
+     "ratio_sup_equal": 2.088,
+     "ci_sup_equal": [
+      1.953,
+      2.227
+     ],
+     "mean_sib": 0.02153,
+     "mean_ctl": 0.01156,
+     "diff": 0.00997,
+     "ci_diff": [
+      0.00852,
+      0.0114
+     ],
+     "top10pct_sup_pair_share": 0.559
+    }
+   }
+  },
+  {
+   "K": 300,
+   "seed": 0,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.137,
+    "same-institution non-siblings": 0.014,
+    "other-institution non-siblings, same country": 0.01
+   },
+   "cluster pair": {
+    "coverage": 0.93,
+    "all": {
+     "pairs": 13524,
+     "supervisors": 1500,
+     "ratio": 2.135,
+     "ci": [
+      2.036,
+      2.231
+     ],
+     "ratio_sup_equal": 2.414,
+     "ci_sup_equal": [
+      2.271,
+      2.572
+     ],
+     "mean_sib": 0.0206,
+     "mean_ctl": 0.00965,
+     "diff": 0.01095,
+     "ci_diff": [
+      0.00968,
+      0.01211
+     ],
+     "top10pct_sup_pair_share": 0.541
+    },
+    "same_cluster_siblings": {
+     "pairs": 1842,
+     "supervisors": 608,
+     "ratio": 1.653,
+     "ci": [
+      1.534,
+      1.772
+     ],
+     "ratio_sup_equal": 1.586,
+     "ci_sup_equal": [
+      1.458,
+      1.707
+     ],
+     "mean_sib": 0.03787,
+     "mean_ctl": 0.0229,
+     "diff": 0.01497,
+     "ci_diff": [
+      0.01234,
+      0.01783
+     ],
+     "top10pct_sup_pair_share": 0.463
+    },
+    "cross_cluster_siblings": {
+     "pairs": 11682,
+     "supervisors": 1396,
+     "ratio": 2.365,
+     "ci": [
+      2.249,
+      2.501
+     ],
+     "ratio_sup_equal": 2.792,
+     "ci_sup_equal": [
+      2.617,
+      3.005
+     ],
+     "mean_sib": 0.01788,
+     "mean_ctl": 0.00756,
+     "diff": 0.01032,
+     "ci_diff": [
+      0.00926,
+      0.0115
+     ],
+     "top10pct_sup_pair_share": 0.535
+    },
+    "without_flagged": {
+     "pairs": 13522,
+     "supervisors": 1499,
+     "ratio": 2.135,
+     "ci": [
+      2.041,
+      2.236
+     ],
+     "ratio_sup_equal": 2.414,
+     "ci_sup_equal": [
+      2.274,
+      2.578
+     ],
+     "mean_sib": 0.02061,
+     "mean_ctl": 0.00965,
+     "diff": 0.01095,
+     "ci_diff": [
+      0.00977,
+      0.01217
+     ],
+     "top10pct_sup_pair_share": 0.54
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.555,
+    "all": {
+     "pairs": 8072,
+     "supervisors": 1033,
+     "ratio": 1.847,
+     "ci": [
+      1.746,
+      1.951
+     ],
+     "ratio_sup_equal": 2.042,
+     "ci_sup_equal": [
+      1.904,
+      2.199
+     ],
+     "mean_sib": 0.02351,
+     "mean_ctl": 0.01273,
+     "diff": 0.01078,
+     "ci_diff": [
+      0.00936,
+      0.01225
+     ],
+     "top10pct_sup_pair_share": 0.543
+    },
+    "same_cluster_siblings": {
+     "pairs": 1102,
+     "supervisors": 370,
+     "ratio": 1.414,
+     "ci": [
+      1.276,
+      1.563
+     ],
+     "ratio_sup_equal": 1.357,
+     "ci_sup_equal": [
+      1.225,
+      1.499
+     ],
+     "mean_sib": 0.04076,
+     "mean_ctl": 0.02882,
+     "diff": 0.01194,
+     "ci_diff": [
+      0.00805,
+      0.01605
+     ],
+     "top10pct_sup_pair_share": 0.453
+    },
+    "cross_cluster_siblings": {
+     "pairs": 6970,
+     "supervisors": 956,
+     "ratio": 2.04,
+     "ci": [
+      1.926,
+      2.171
+     ],
+     "ratio_sup_equal": 2.317,
+     "ci_sup_equal": [
+      2.137,
+      2.505
+     ],
+     "mean_sib": 0.02078,
+     "mean_ctl": 0.01019,
+     "diff": 0.01059,
+     "ci_diff": [
+      0.00923,
+      0.01219
+     ],
+     "top10pct_sup_pair_share": 0.539
+    },
+    "without_flagged": {
+     "pairs": 8072,
+     "supervisors": 1033,
+     "ratio": 1.847,
+     "ci": [
+      1.746,
+      1.951
+     ],
+     "ratio_sup_equal": 2.042,
+     "ci_sup_equal": [
+      1.904,
+      2.199
+     ],
+     "mean_sib": 0.02351,
+     "mean_ctl": 0.01273,
+     "diff": 0.01078,
+     "ci_diff": [
+      0.00936,
+      0.01225
+     ],
+     "top10pct_sup_pair_share": 0.543
+    }
+   },
+   "cluster pair + title band + same institution": {
+    "coverage": 0.294,
+    "all": {
+     "pairs": 4275,
+     "supervisors": 677,
+     "ratio": 1.799,
+     "ci": [
+      1.68,
+      1.94
+     ],
+     "ratio_sup_equal": 1.953,
+     "ci_sup_equal": [
+      1.796,
+      2.149
+     ],
+     "mean_sib": 0.02245,
+     "mean_ctl": 0.01248,
+     "diff": 0.00997,
+     "ci_diff": [
+      0.0084,
+      0.01181
+     ],
+     "top10pct_sup_pair_share": 0.529
+    },
+    "same_cluster_siblings": {
+     "pairs": 448,
+     "supervisors": 175,
+     "ratio": 1.502,
+     "ci": [
+      1.311,
+      1.732
+     ],
+     "ratio_sup_equal": 1.546,
+     "ci_sup_equal": [
+      1.329,
+      1.779
+     ],
+     "mean_sib": 0.04555,
+     "mean_ctl": 0.03033,
+     "diff": 0.01522,
+     "ci_diff": [
+      0.0095,
+      0.02133
+     ],
+     "top10pct_sup_pair_share": 0.415
+    },
+    "cross_cluster_siblings": {
+     "pairs": 3827,
+     "supervisors": 636,
+     "ratio": 1.901,
+     "ci": [
+      1.775,
+      2.04
+     ],
+     "ratio_sup_equal": 1.991,
+     "ci_sup_equal": [
+      1.806,
+      2.198
+     ],
+     "mean_sib": 0.01975,
+     "mean_ctl": 0.01039,
+     "diff": 0.00936,
+     "ci_diff": [
+      0.00782,
+      0.01092
+     ],
+     "top10pct_sup_pair_share": 0.522
+    },
+    "without_flagged": {
+     "pairs": 4275,
+     "supervisors": 677,
+     "ratio": 1.799,
+     "ci": [
+      1.68,
+      1.94
+     ],
+     "ratio_sup_equal": 1.953,
+     "ci_sup_equal": [
+      1.796,
+      2.149
+     ],
+     "mean_sib": 0.02245,
+     "mean_ctl": 0.01248,
+     "diff": 0.00997,
+     "ci_diff": [
+      0.0084,
+      0.01181
+     ],
+     "top10pct_sup_pair_share": 0.529
+    }
+   }
+  },
+  {
+   "K": 500,
+   "seed": 0,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.097,
+    "same-institution non-siblings": 0.009,
+    "other-institution non-siblings, same country": 0.006
+   },
+   "cluster pair": {
+    "coverage": 0.874,
+    "all": {
+     "pairs": 12701,
+     "supervisors": 1425,
+     "ratio": 2.024,
+     "ci": [
+      1.943,
+      2.112
+     ],
+     "ratio_sup_equal": 2.232,
+     "ci_sup_equal": [
+      2.103,
+      2.366
+     ],
+     "mean_sib": 0.02078,
+     "mean_ctl": 0.01027,
+     "diff": 0.01052,
+     "ci_diff": [
+      0.00933,
+      0.01175
+     ],
+     "top10pct_sup_pair_share": 0.544
+    },
+    "same_cluster_siblings": {
+     "pairs": 1205,
+     "supervisors": 470,
+     "ratio": 1.667,
+     "ci": [
+      1.538,
+      1.799
+     ],
+     "ratio_sup_equal": 1.719,
+     "ci_sup_equal": [
+      1.586,
+      1.861
+     ],
+     "mean_sib": 0.04282,
+     "mean_ctl": 0.02569,
+     "diff": 0.01713,
+     "ci_diff": [
+      0.01384,
+      0.02077
+     ],
+     "top10pct_sup_pair_share": 0.439
+    },
+    "cross_cluster_siblings": {
+     "pairs": 11496,
+     "supervisors": 1360,
+     "ratio": 2.136,
+     "ci": [
+      2.038,
+      2.24
+     ],
+     "ratio_sup_equal": 2.401,
+     "ci_sup_equal": [
+      2.232,
+      2.574
+     ],
+     "mean_sib": 0.01847,
+     "mean_ctl": 0.00865,
+     "diff": 0.00982,
+     "ci_diff": [
+      0.00862,
+      0.01106
+     ],
+     "top10pct_sup_pair_share": 0.544
+    },
+    "without_flagged": {
+     "pairs": 12698,
+     "supervisors": 1424,
+     "ratio": 2.024,
+     "ci": [
+      1.943,
+      2.114
+     ],
+     "ratio_sup_equal": 2.232,
+     "ci_sup_equal": [
+      2.097,
+      2.37
+     ],
+     "mean_sib": 0.02079,
+     "mean_ctl": 0.01027,
+     "diff": 0.01052,
+     "ci_diff": [
+      0.00937,
+      0.01171
+     ],
+     "top10pct_sup_pair_share": 0.544
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.336,
+    "all": {
+     "pairs": 4885,
+     "supervisors": 768,
+     "ratio": 1.765,
+     "ci": [
+      1.646,
+      1.897
+     ],
+     "ratio_sup_equal": 1.968,
+     "ci_sup_equal": [
+      1.805,
+      2.137
+     ],
+     "mean_sib": 0.02514,
+     "mean_ctl": 0.01425,
+     "diff": 0.01089,
+     "ci_diff": [
+      0.00894,
+      0.01302
+     ],
+     "top10pct_sup_pair_share": 0.542
+    },
+    "same_cluster_siblings": {
+     "pairs": 437,
+     "supervisors": 184,
+     "ratio": 1.517,
+     "ci": [
+      1.32,
+      1.748
+     ],
+     "ratio_sup_equal": 1.713,
+     "ci_sup_equal": [
+      1.498,
+      1.946
+     ],
+     "mean_sib": 0.04912,
+     "mean_ctl": 0.03239,
+     "diff": 0.01673,
+     "ci_diff": [
+      0.01053,
+      0.02402
+     ],
+     "top10pct_sup_pair_share": 0.41
+    },
+    "cross_cluster_siblings": {
+     "pairs": 4448,
+     "supervisors": 728,
+     "ratio": 1.828,
+     "ci": [
+      1.713,
+      1.956
+     ],
+     "ratio_sup_equal": 2.061,
+     "ci_sup_equal": [
+      1.871,
+      2.268
+     ],
+     "mean_sib": 0.02279,
+     "mean_ctl": 0.01247,
+     "diff": 0.01032,
+     "ci_diff": [
+      0.00865,
+      0.01223
+     ],
+     "top10pct_sup_pair_share": 0.542
+    },
+    "without_flagged": {
+     "pairs": 4885,
+     "supervisors": 768,
+     "ratio": 1.765,
+     "ci": [
+      1.646,
+      1.897
+     ],
+     "ratio_sup_equal": 1.968,
+     "ci_sup_equal": [
+      1.805,
+      2.137
+     ],
+     "mean_sib": 0.02514,
+     "mean_ctl": 0.01425,
+     "diff": 0.01089,
+     "ci_diff": [
+      0.00894,
+      0.01302
+     ],
+     "top10pct_sup_pair_share": 0.542
+    }
+   }
+  },
+  {
+   "K": 100,
+   "seed": 1,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.243,
+    "same-institution non-siblings": 0.034,
+    "other-institution non-siblings, same country": 0.027
+   },
+   "cluster pair": {
+    "coverage": 0.989,
+    "all": {
+     "pairs": 14373,
+     "supervisors": 1589,
+     "ratio": 2.399,
+     "ci": [
+      2.291,
+      2.518
+     ],
+     "ratio_sup_equal": 2.526,
+     "ci_sup_equal": [
+      2.399,
+      2.68
+     ],
+     "mean_sib": 0.02009,
+     "mean_ctl": 0.00838,
+     "diff": 0.01171,
+     "ci_diff": [
+      0.01055,
+      0.01297
+     ],
+     "top10pct_sup_pair_share": 0.532
+    },
+    "same_cluster_siblings": {
+     "pairs": 3491,
+     "supervisors": 909,
+     "ratio": 1.989,
+     "ci": [
+      1.871,
+      2.109
+     ],
+     "ratio_sup_equal": 2.009,
+     "ci_sup_equal": [
+      1.884,
+      2.145
+     ],
+     "mean_sib": 0.03333,
+     "mean_ctl": 0.01676,
+     "diff": 0.01657,
+     "ci_diff": [
+      0.01455,
+      0.01864
+     ],
+     "top10pct_sup_pair_share": 0.487
+    },
+    "cross_cluster_siblings": {
+     "pairs": 10882,
+     "supervisors": 1350,
+     "ratio": 2.786,
+     "ci": [
+      2.61,
+      2.973
+     ],
+     "ratio_sup_equal": 3.182,
+     "ci_sup_equal": [
+      2.974,
+      3.404
+     ],
+     "mean_sib": 0.01584,
+     "mean_ctl": 0.00569,
+     "diff": 0.01016,
+     "ci_diff": [
+      0.00895,
+      0.01135
+     ],
+     "top10pct_sup_pair_share": 0.523
+    },
+    "without_flagged": {
+     "pairs": 14370,
+     "supervisors": 1588,
+     "ratio": 2.399,
+     "ci": [
+      2.289,
+      2.511
+     ],
+     "ratio_sup_equal": 2.526,
+     "ci_sup_equal": [
+      2.384,
+      2.672
+     ],
+     "mean_sib": 0.0201,
+     "mean_ctl": 0.00838,
+     "diff": 0.01172,
+     "ci_diff": [
+      0.01053,
+      0.01292
+     ],
+     "top10pct_sup_pair_share": 0.532
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.878,
+    "all": {
+     "pairs": 12770,
+     "supervisors": 1422,
+     "ratio": 2.058,
+     "ci": [
+      1.963,
+      2.17
+     ],
+     "ratio_sup_equal": 2.162,
+     "ci_sup_equal": [
+      2.031,
+      2.298
+     ],
+     "mean_sib": 0.02061,
+     "mean_ctl": 0.01001,
+     "diff": 0.01059,
+     "ci_diff": [
+      0.00932,
+      0.0119
+     ],
+     "top10pct_sup_pair_share": 0.546
+    },
+    "same_cluster_siblings": {
+     "pairs": 3052,
+     "supervisors": 792,
+     "ratio": 1.692,
+     "ci": [
+      1.579,
+      1.818
+     ],
+     "ratio_sup_equal": 1.665,
+     "ci_sup_equal": [
+      1.552,
+      1.776
+     ],
+     "mean_sib": 0.03351,
+     "mean_ctl": 0.01981,
+     "diff": 0.0137,
+     "ci_diff": [
+      0.01152,
+      0.01596
+     ],
+     "top10pct_sup_pair_share": 0.508
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9718,
+     "supervisors": 1206,
+     "ratio": 2.387,
+     "ci": [
+      2.242,
+      2.541
+     ],
+     "ratio_sup_equal": 2.693,
+     "ci_sup_equal": [
+      2.5,
+      2.887
+     ],
+     "mean_sib": 0.01655,
+     "mean_ctl": 0.00694,
+     "diff": 0.00962,
+     "ci_diff": [
+      0.0084,
+      0.01093
+     ],
+     "top10pct_sup_pair_share": 0.532
+    },
+    "without_flagged": {
+     "pairs": 12770,
+     "supervisors": 1422,
+     "ratio": 2.058,
+     "ci": [
+      1.963,
+      2.17
+     ],
+     "ratio_sup_equal": 2.162,
+     "ci_sup_equal": [
+      2.031,
+      2.298
+     ],
+     "mean_sib": 0.02061,
+     "mean_ctl": 0.01001,
+     "diff": 0.01059,
+     "ci_diff": [
+      0.00932,
+      0.0119
+     ],
+     "top10pct_sup_pair_share": 0.546
+    }
+   }
+  },
+  {
+   "K": 100,
+   "seed": 2,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.238,
+    "same-institution non-siblings": 0.035,
+    "other-institution non-siblings, same country": 0.026
+   },
+   "cluster pair": {
+    "coverage": 0.989,
+    "all": {
+     "pairs": 14380,
+     "supervisors": 1586,
+     "ratio": 2.422,
+     "ci": [
+      2.3,
+      2.556
+     ],
+     "ratio_sup_equal": 2.741,
+     "ci_sup_equal": [
+      2.589,
+      2.918
+     ],
+     "mean_sib": 0.02037,
+     "mean_ctl": 0.00841,
+     "diff": 0.01196,
+     "ci_diff": [
+      0.01057,
+      0.01336
+     ],
+     "top10pct_sup_pair_share": 0.533
+    },
+    "same_cluster_siblings": {
+     "pairs": 3404,
+     "supervisors": 864,
+     "ratio": 1.941,
+     "ci": [
+      1.829,
+      2.073
+     ],
+     "ratio_sup_equal": 2.053,
+     "ci_sup_equal": [
+      1.919,
+      2.213
+     ],
+     "mean_sib": 0.03328,
+     "mean_ctl": 0.01715,
+     "diff": 0.01613,
+     "ci_diff": [
+      0.01417,
+      0.01825
+     ],
+     "top10pct_sup_pair_share": 0.492
+    },
+    "cross_cluster_siblings": {
+     "pairs": 10976,
+     "supervisors": 1374,
+     "ratio": 2.871,
+     "ci": [
+      2.697,
+      3.058
+     ],
+     "ratio_sup_equal": 3.376,
+     "ci_sup_equal": [
+      3.162,
+      3.614
+     ],
+     "mean_sib": 0.01637,
+     "mean_ctl": 0.0057,
+     "diff": 0.01067,
+     "ci_diff": [
+      0.00924,
+      0.01206
+     ],
+     "top10pct_sup_pair_share": 0.523
+    },
+    "without_flagged": {
+     "pairs": 14377,
+     "supervisors": 1585,
+     "ratio": 2.422,
+     "ci": [
+      2.293,
+      2.55
+     ],
+     "ratio_sup_equal": 2.742,
+     "ci_sup_equal": [
+      2.58,
+      2.893
+     ],
+     "mean_sib": 0.02037,
+     "mean_ctl": 0.00841,
+     "diff": 0.01196,
+     "ci_diff": [
+      0.01065,
+      0.01329
+     ],
+     "top10pct_sup_pair_share": 0.533
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.883,
+    "all": {
+     "pairs": 12832,
+     "supervisors": 1456,
+     "ratio": 2.063,
+     "ci": [
+      1.948,
+      2.184
+     ],
+     "ratio_sup_equal": 2.354,
+     "ci_sup_equal": [
+      2.214,
+      2.502
+     ],
+     "mean_sib": 0.02094,
+     "mean_ctl": 0.01015,
+     "diff": 0.01079,
+     "ci_diff": [
+      0.00931,
+      0.01227
+     ],
+     "top10pct_sup_pair_share": 0.546
+    },
+    "same_cluster_siblings": {
+     "pairs": 3027,
+     "supervisors": 767,
+     "ratio": 1.642,
+     "ci": [
+      1.539,
+      1.765
+     ],
+     "ratio_sup_equal": 1.749,
+     "ci_sup_equal": [
+      1.62,
+      1.88
+     ],
+     "mean_sib": 0.03362,
+     "mean_ctl": 0.02048,
+     "diff": 0.01314,
+     "ci_diff": [
+      0.01113,
+      0.01546
+     ],
+     "top10pct_sup_pair_share": 0.501
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9805,
+     "supervisors": 1264,
+     "ratio": 2.446,
+     "ci": [
+      2.276,
+      2.635
+     ],
+     "ratio_sup_equal": 2.869,
+     "ci_sup_equal": [
+      2.675,
+      3.09
+     ],
+     "mean_sib": 0.01702,
+     "mean_ctl": 0.00696,
+     "diff": 0.01006,
+     "ci_diff": [
+      0.00847,
+      0.01164
+     ],
+     "top10pct_sup_pair_share": 0.536
+    },
+    "without_flagged": {
+     "pairs": 12830,
+     "supervisors": 1455,
+     "ratio": 2.063,
+     "ci": [
+      1.95,
+      2.172
+     ],
+     "ratio_sup_equal": 2.354,
+     "ci_sup_equal": [
+      2.217,
+      2.513
+     ],
+     "mean_sib": 0.02094,
+     "mean_ctl": 0.01015,
+     "diff": 0.01079,
+     "ci_diff": [
+      0.0093,
+      0.01222
+     ],
+     "top10pct_sup_pair_share": 0.546
+    }
+   }
+  },
+  {
+   "K": 100,
+   "seed": 3,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.235,
+    "same-institution non-siblings": 0.034,
+    "other-institution non-siblings, same country": 0.026
+   },
+   "cluster pair": {
+    "coverage": 0.987,
+    "all": {
+     "pairs": 14354,
+     "supervisors": 1586,
+     "ratio": 2.415,
+     "ci": [
+      2.317,
+      2.523
+     ],
+     "ratio_sup_equal": 2.731,
+     "ci_sup_equal": [
+      2.59,
+      2.894
+     ],
+     "mean_sib": 0.02017,
+     "mean_ctl": 0.00835,
+     "diff": 0.01182,
+     "ci_diff": [
+      0.01065,
+      0.01298
+     ],
+     "top10pct_sup_pair_share": 0.533
+    },
+    "same_cluster_siblings": {
+     "pairs": 3344,
+     "supervisors": 861,
+     "ratio": 1.945,
+     "ci": [
+      1.836,
+      2.058
+     ],
+     "ratio_sup_equal": 2.013,
+     "ci_sup_equal": [
+      1.893,
+      2.149
+     ],
+     "mean_sib": 0.03328,
+     "mean_ctl": 0.01711,
+     "diff": 0.01617,
+     "ci_diff": [
+      0.01412,
+      0.01811
+     ],
+     "top10pct_sup_pair_share": 0.479
+    },
+    "cross_cluster_siblings": {
+     "pairs": 11010,
+     "supervisors": 1375,
+     "ratio": 2.844,
+     "ci": [
+      2.7,
+      3.005
+     ],
+     "ratio_sup_equal": 3.445,
+     "ci_sup_equal": [
+      3.232,
+      3.66
+     ],
+     "mean_sib": 0.01619,
+     "mean_ctl": 0.00569,
+     "diff": 0.0105,
+     "ci_diff": [
+      0.00949,
+      0.01163
+     ],
+     "top10pct_sup_pair_share": 0.522
+    },
+    "without_flagged": {
+     "pairs": 14351,
+     "supervisors": 1585,
+     "ratio": 2.415,
+     "ci": [
+      2.315,
+      2.529
+     ],
+     "ratio_sup_equal": 2.732,
+     "ci_sup_equal": [
+      2.579,
+      2.893
+     ],
+     "mean_sib": 0.02018,
+     "mean_ctl": 0.00835,
+     "diff": 0.01182,
+     "ci_diff": [
+      0.01071,
+      0.01304
+     ],
+     "top10pct_sup_pair_share": 0.533
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.879,
+    "all": {
+     "pairs": 12783,
+     "supervisors": 1432,
+     "ratio": 2.076,
+     "ci": [
+      1.983,
+      2.168
+     ],
+     "ratio_sup_equal": 2.338,
+     "ci_sup_equal": [
+      2.195,
+      2.474
+     ],
+     "mean_sib": 0.02058,
+     "mean_ctl": 0.00991,
+     "diff": 0.01067,
+     "ci_diff": [
+      0.00938,
+      0.0119
+     ],
+     "top10pct_sup_pair_share": 0.541
+    },
+    "same_cluster_siblings": {
+     "pairs": 3040,
+     "supervisors": 776,
+     "ratio": 1.709,
+     "ci": [
+      1.605,
+      1.82
+     ],
+     "ratio_sup_equal": 1.751,
+     "ci_sup_equal": [
+      1.628,
+      1.865
+     ],
+     "mean_sib": 0.03352,
+     "mean_ctl": 0.01961,
+     "diff": 0.01391,
+     "ci_diff": [
+      0.01196,
+      0.01607
+     ],
+     "top10pct_sup_pair_share": 0.481
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9743,
+     "supervisors": 1229,
+     "ratio": 2.402,
+     "ci": [
+      2.279,
+      2.539
+     ],
+     "ratio_sup_equal": 2.946,
+     "ci_sup_equal": [
+      2.757,
+      3.162
+     ],
+     "mean_sib": 0.01654,
+     "mean_ctl": 0.00689,
+     "diff": 0.00966,
+     "ci_diff": [
+      0.00854,
+      0.01084
+     ],
+     "top10pct_sup_pair_share": 0.531
+    },
+    "without_flagged": {
+     "pairs": 12783,
+     "supervisors": 1432,
+     "ratio": 2.076,
+     "ci": [
+      1.983,
+      2.168
+     ],
+     "ratio_sup_equal": 2.338,
+     "ci_sup_equal": [
+      2.195,
+      2.474
+     ],
+     "mean_sib": 0.02058,
+     "mean_ctl": 0.00991,
+     "diff": 0.01067,
+     "ci_diff": [
+      0.00938,
+      0.0119
+     ],
+     "top10pct_sup_pair_share": 0.541
+    }
+   }
+  },
+  {
+   "K": 100,
+   "seed": 4,
+   "sibling_pairs": 14537,
+   "share_same_cluster": {
+    "siblings": 0.24,
+    "same-institution non-siblings": 0.034,
+    "other-institution non-siblings, same country": 0.027
+   },
+   "cluster pair": {
+    "coverage": 0.989,
+    "all": {
+     "pairs": 14379,
+     "supervisors": 1594,
+     "ratio": 2.391,
+     "ci": [
+      2.27,
+      2.525
+     ],
+     "ratio_sup_equal": 2.65,
+     "ci_sup_equal": [
+      2.495,
+      2.811
+     ],
+     "mean_sib": 0.01982,
+     "mean_ctl": 0.00829,
+     "diff": 0.01153,
+     "ci_diff": [
+      0.01023,
+      0.01285
+     ],
+     "top10pct_sup_pair_share": 0.534
+    },
+    "same_cluster_siblings": {
+     "pairs": 3440,
+     "supervisors": 872,
+     "ratio": 1.954,
+     "ci": [
+      1.834,
+      2.079
+     ],
+     "ratio_sup_equal": 2.041,
+     "ci_sup_equal": [
+      1.894,
+      2.187
+     ],
+     "mean_sib": 0.03247,
+     "mean_ctl": 0.01662,
+     "diff": 0.01585,
+     "ci_diff": [
+      0.01382,
+      0.01798
+     ],
+     "top10pct_sup_pair_share": 0.492
+    },
+    "cross_cluster_siblings": {
+     "pairs": 10939,
+     "supervisors": 1356,
+     "ratio": 2.794,
+     "ci": [
+      2.632,
+      2.969
+     ],
+     "ratio_sup_equal": 3.255,
+     "ci_sup_equal": [
+      3.038,
+      3.463
+     ],
+     "mean_sib": 0.01584,
+     "mean_ctl": 0.00567,
+     "diff": 0.01017,
+     "ci_diff": [
+      0.0089,
+      0.01138
+     ],
+     "top10pct_sup_pair_share": 0.521
+    },
+    "without_flagged": {
+     "pairs": 14376,
+     "supervisors": 1593,
+     "ratio": 2.391,
+     "ci": [
+      2.272,
+      2.517
+     ],
+     "ratio_sup_equal": 2.65,
+     "ci_sup_equal": [
+      2.493,
+      2.821
+     ],
+     "mean_sib": 0.01982,
+     "mean_ctl": 0.00829,
+     "diff": 0.01153,
+     "ci_diff": [
+      0.01031,
+      0.0128
+     ],
+     "top10pct_sup_pair_share": 0.534
+    }
+   },
+   "cluster pair + same institution": {
+    "coverage": 0.883,
+    "all": {
+     "pairs": 12839,
+     "supervisors": 1435,
+     "ratio": 2.072,
+     "ci": [
+      1.961,
+      2.184
+     ],
+     "ratio_sup_equal": 2.273,
+     "ci_sup_equal": [
+      2.131,
+      2.412
+     ],
+     "mean_sib": 0.02042,
+     "mean_ctl": 0.00986,
+     "diff": 0.01056,
+     "ci_diff": [
+      0.00924,
+      0.01192
+     ],
+     "top10pct_sup_pair_share": 0.538
+    },
+    "same_cluster_siblings": {
+     "pairs": 3045,
+     "supervisors": 765,
+     "ratio": 1.681,
+     "ci": [
+      1.578,
+      1.805
+     ],
+     "ratio_sup_equal": 1.782,
+     "ci_sup_equal": [
+      1.656,
+      1.914
+     ],
+     "mean_sib": 0.03333,
+     "mean_ctl": 0.01983,
+     "diff": 0.0135,
+     "ci_diff": [
+      0.01149,
+      0.016
+     ],
+     "top10pct_sup_pair_share": 0.496
+    },
+    "cross_cluster_siblings": {
+     "pairs": 9794,
+     "supervisors": 1217,
+     "ratio": 2.428,
+     "ci": [
+      2.265,
+      2.63
+     ],
+     "ratio_sup_equal": 2.774,
+     "ci_sup_equal": [
+      2.583,
+      2.965
+     ],
+     "mean_sib": 0.01641,
+     "mean_ctl": 0.00676,
+     "diff": 0.00965,
+     "ci_diff": [
+      0.00834,
+      0.01118
+     ],
+     "top10pct_sup_pair_share": 0.525
+    },
+    "without_flagged": {
+     "pairs": 12836,
+     "supervisors": 1434,
+     "ratio": 2.072,
+     "ci": [
+      1.972,
+      2.183
+     ],
+     "ratio_sup_equal": 2.273,
+     "ci_sup_equal": [
+      2.136,
+      2.421
+     ],
+     "mean_sib": 0.02042,
+     "mean_ctl": 0.00986,
+     "diff": 0.01057,
+     "ci_diff": [
+      0.00929,
+      0.01191
+     ],
+     "top10pct_sup_pair_share": 0.538
+    }
+   }
+  }
+ ]
+}
