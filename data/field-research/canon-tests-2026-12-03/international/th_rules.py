@@ -1,0 +1,20 @@
+"""Title rules shared by thompson_hobsbawm.py and th_corpus.py."""
+RULES = {
+ 'p-380': [('Making of the English Working Class', r'making of the english|formaci[oó]n de la clase obrera|forma[cç][aã]o da classe oper|formation de la classe ouvri|entstehung der englischen arbeiterklasse'),
+           ('Customs in Common', r'customs in common|costumes em comum|usages de la coutume|coutumes,? r[eé]sistances|costumbres en com[uú]n|plebeische kultur'),
+           ('Moral Economy essay(s)', r'moral economy|economia moral|economía moral|[ée]conomie morale'),
+           ('Time, Work-Discipline essay', r'time,? work|work.?discipline|tempo,? disciplina|tiempo,? disciplina|temps,? discipline'),
+           ('Tradicion/revuelta (Spanish essays)', r'tradici[oó]n,? revuelta'),
+           ('Poverty of Theory', r'poverty of theory|mis[eé]ria da teoria|mis[eè]re de la th[eé]orie|miseria de la teor'),
+           ('Whigs and Hunters', r'whigs and hunters|senhores e ca[cç]adores|guerre des for[eê]ts'),
+           ('Peculiarities / other essays', r'.')],
+ 'p-384': [('Age of Extremes', r'age of extremes|era dos extremos|[aâ]ge des extr[eê]mes|historia del siglo xx|zeitalter der extreme'),
+           ('Nations and Nationalism', r'nations and nationalism|na[cç][oõ]es e nacionalismo|nations et nationalisme|naciones y nacionalismo|nationen und nationalismus'),
+           ('Invention of Tradition', r'invent(ion|ing) (of )?tradition|inven[cç][aã]o das tradi|invention de la tradition|invenci[oó]n de la tradici|erfindung'),
+           ('Age of Revolution', r'age of revolution|era das revolu|[eè]re des r[eé]volutions|era de la revoluci'),
+           ('Age of Capital', r'age of capital|era do capital|[eè]re du capital|era del capital'),
+           ('Age of Empire', r'age of empire|era dos imp[eé]rios|[eè]re des empires|era del imperio'),
+           ('Primitive Rebels / Bandits', r'primitive rebels|rebeldes primitivos|bandits|bandidos|primitifs de la r[eé]volte'),
+           ('On History', r'^on history|sobre hist[oó]ria|sobre la historia|^l.histoire'),
+           ('Other', r'.')],
+}

@@ -20,6 +20,15 @@ Hobsbawm shows the same kind of difference: *The Age of Extremes* leads in Brazi
 A Brazilian and a Canadian doctoral student who both "cite Thompson" have, more often than not,
 read different Thompsons.
 
+## Added 2026-12-03: the translation dates fit
+
+Portuguese: *The Making* 1987, *Customs in Common* 1998, but its core essays circulated in a
+Spanish edition from 1979 and Brazilian historians of slavery cited that (Lara 1995). In
+Brazilian theses the two books were level in 2000–09 (20 against 23) and *Customs* leads after
+2010 (80 against 47; 99 against 71; 48 against 38 by five-year period). French: *The Making*
+1988, *Customs* only 2015. In French theses *The Making* leads in every period and *Customs* is
+cited by none before 2015 and by three to five after. See sheet 10 and `literature.md` section 5.
+
 ## Survived
 
 - Title splitting: each Portuguese title is a single work in the data; the three volumes of
