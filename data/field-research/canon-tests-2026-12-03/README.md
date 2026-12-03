@@ -55,8 +55,12 @@ Share of citations going to the canon, out of sample (depth 10; depth 25 in brac
 - Sharing is local. Two articles in the same journal share a canon person four to five times
   as often as chance; two in different journals 0.7 times. Two theses from the same country
   1.17 times, from different countries 0.94 (CA theses share most, GB least).
-- Whole-pool observed and expected agree (ratio about 1.0): people are not read in bundles
-  beyond what journal and country explain at this depth.
+- The whole-pool "expected" column is not a test of bundling. It equals the mean number of
+  shared people per pair, so observed/expected falls below 1 when sharing concentrates in the
+  same pairs (review, 2026-12-03). The ratios of 0.89-0.98 therefore point to some clustering.
+  A proper test needs a null that keeps each item's depth and each person's reach within
+  journal or country; not yet run. The same-journal figure shows that journals read
+  differently, not bundling inside a journal.
 
 Limits: 2020-22 articles are few (1,451) and sit at the edge of the parsed notes; the 1960s
 rest on 970 articles and extraction quality by decade has not been audited; the generalist
@@ -85,3 +89,17 @@ Brazilian theses cite *Costumes em comum* more than *A formação da classe oper
 Each title is one work key; no splitting by volume subtitle was found. In Canada, the United
 States and Britain *The Making* leads (59 to 17; 85 to 38 for "The Moral Economy"; 68).
 The claim holds.
+
+## Open after adversarial review (2026-12-03)
+
+- Supervision: the ratio keeps falling as controls tighten (no plateau shown), K and seed were
+  changed together, no confidence intervals, and citation-based field controls cannot separate
+  training from students being chosen for topical closeness. Needs a topic control independent
+  of citations (titles, abstracts), a K sweep at one seed, and intervals clustered by supervisor.
+- Canon share out of sample rises with the size of the half the list is picked on, so the
+  article-versus-thesis and early-versus-late comparisons need equal-size picks.
+- Thesis match rate (cited works in graph / bibliography entries) rose from 2000-04 to 2020-25
+  in all three countries; under-matched early bibliographies keep mostly well-known books,
+  which inflates early canon share. Needs a wave-specific matching audit.
+- `pairwise-sharing.csv` (no depth in the name) is a stale output of the first, wrong null
+  formula; ignore it.

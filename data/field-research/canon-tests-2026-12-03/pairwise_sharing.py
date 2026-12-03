@@ -98,4 +98,4 @@ for d in decs:
     run(f'articles {d} panel, pairs in the same journal', ks, groups=grp, cross=False)
 with open(OUT / f'pairwise-sharing-D{D}.csv', 'w', newline='') as f:
     W = csv.DictWriter(f, fieldnames=list(out[0])); W.writeheader(); W.writerows(out)
-json.dump(sorted(panel), open(OUT / 'pairwise-panel-journals.json', 'w'), indent=1)
+json.dump(sorted(panel), open(OUT / f'pairwise-panel-journals-D{D}.json', 'w'), indent=1)
