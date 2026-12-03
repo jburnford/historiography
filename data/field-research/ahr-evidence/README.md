@@ -20,4 +20,5 @@ in 42 English-language journals whose footnotes were parsed from JSTOR; parsed n
 | [08 Theory from outside history](08-theory-from-outside.md) | ready |
 | [09 Which names travel and which stay home](09-names-that-travel.md) | ready |
 | [10 Whose canon? Five countries compared](10-whose-canon.md) | ready; coverage differs by country |
+| [11 What a citation does on the page](11-what-citations-do.md) | pilot only |
 | [Reading list, verified](literature.md) | 82 entries; read-depth marked per entry |
