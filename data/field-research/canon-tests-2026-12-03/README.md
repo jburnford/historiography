@@ -45,9 +45,9 @@ Share of citations going to the canon, out of sample (depth 10; depth 25 in brac
 | 18 journals present every decade | 8.4% | 8.2% | 7.3% | 6.3% | 5.4% | 5.5% |
 | pairs sharing a canon person (18 journals) | 0.85% | 0.82% | 0.63% | 0.47% | 0.36% | 0.38% |
 
-- The thesis canon did not thin after 2000. The fall reported earlier from 2000-04 was the
-  in-sample selection effect on a small first window. (The low 2000-04 figure here is the same
-  small sample seen from the other side: a top 100 picked from 130 theses is noisy.)
+- Theses, corrected after a time-symmetric check (below): the depth-10 figure for 2000-04 is
+  too low, because a top 100 picked from 130 theses at ten names each is mostly noise. From
+  2010-14 the thesis canon is flat. Between 2000-04 and 2010-14 it probably thinned somewhat.
 - The article canon has thinned for sixty years, most of it before 2000; 2000s to 2010s is flat
   in the fixed journals.
 - At equal depth the article canon is heavier than the thesis canon (about 5% of citations
@@ -61,6 +61,22 @@ Share of citations going to the canon, out of sample (depth 10; depth 25 in brac
 Limits: 2020-22 articles are few (1,451) and sit at the edge of the parsed notes; the 1960s
 rest on 970 articles and extraction quality by decade has not been audited; the generalist
 flagships (AHR, Past & Present, EHR, CHR) are absent.
+
+### Time-symmetric check (theses, full bibliographies, 100 splits, lists picked on 165 theses)
+
+Share of a thesis's person citations going to a top 100, mean over theses:
+
+| list picked in | own window, held out | measured 2000-04 | 2010-14 | 2020-25 |
+| --- | --- | --- | --- | --- |
+| 2000-04 | 4.16% | | 2.69% | 2.04% |
+| 2010-14 | 3.38% | 3.42% | | 2.96% |
+| 2020-25 | 3.29% | 2.61% | 3.11% | |
+
+A list loses share in both directions, so part of any "decline of the early canon" is turnover.
+The loss is not symmetric: the early list loses half going forward, the late list a fifth going
+back, and the 2010-14 list does as well in 2000-04 as in its own window. Newly picked lists hold
+4.2% early against 3.3-3.4% from 2010. The early sample is half Canadian, which raises its
+internal sharing; pooled, not country-weighted.
 
 ## 3. Thompson in Brazil
 
