@@ -13,6 +13,15 @@ db = duckdb.connect(str(OUT / 'shares.duckdb')) if '--keep' in sys.argv else duc
 G = '/home/jic823/historiography/build/graph'
 db.execute(f"""create or replace table h as select x.*, w.journal, case when x.year<=2004 then 0 when x.year<=2009 then 1 when x.year<=2014 then 2 when x.year<=2019 then 3 else 4 end w
   from '/home/jic823/historiography/build/canon-ego-hits.parquet' x join '{G}/work.parquet' w on w.key=x.item""")
+# Articles whose citations were parsed from the JSTOR full-text notes ('js') are comparable across windows; articles known
+# only from publisher reference deposits (Crossref) carry ~8 keyed people against ~20 and far fewer old works, and they
+# go from 25% of panel articles in 2000-04 to 71% in 2020-25. The article series therefore uses parsed articles only,
+# in journals with 15+ parsed articles in every window. `panel` is redefined to mean exactly that set.
+db.execute(f"""create or replace table src as select "from" k, bool_or(source like '%jstor%') js from '{G}/cites.parquet' group by 1""")
+db.execute("create or replace table h0 as select h.* exclude(panel), coalesce(src.js,false) js from h left join src on src.k=h.item")
+db.execute("""create or replace table pj as select journal from (select journal,w,count(distinct item) n from h0 where kind='article' and js group by all) group by 1 having count(*)=5 and min(n)>=15""")
+db.execute("create or replace table h as select h0.*, (kind='article' and js and journal in (select journal from pj)) panel from h0")
+db.execute("drop table h0")
 db.execute("create or replace table jt as select journal,w,count(*) pairs,count(distinct item) items from h where kind='article' and panel group by all")
 db.execute("create or replace table nj as select w,count(*) nj from jt group by 1")
 db.execute("""create or replace table art as select person,w, sum(s)/any_value(nj)*1e4 art, sum(r)/any_value(nj)*100 art_reach, sum(n) art_n from

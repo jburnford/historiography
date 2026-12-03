@@ -1,3 +1,4 @@
+import re
 import duckdb, sys, json
 D='/home/jic823/historiography/data/field-research/canon-ego-fields-2026-12-03'
 db=duckdb.connect(D+'/shares.duckdb',read_only=True); q=lambda s,*a: db.execute(s,a).fetchall()
@@ -7,12 +8,13 @@ db.execute(f"create temp table ew as select * from read_csv_auto('{D}/ego-window
 WN=['2000-2004','2005-2009','2010-2014','2015-2019','2020-2025']
 F=json.load(open(sys.argv[1]))
 def key(n):
+    if re.fullmatch(r'p-\d+',n): return q('select key,label,n from nm where key=?',n)[0] if True else q('select key,label from nm where key=?',n)[0]
     r=q("select key,label,n from nm where label ilike ? order by n desc limit 1",n)
     if not r and ',' in n:
         a,b=n.strip('%').split(',',1); r=q("select key,label,n from nm where label ilike ? order by n desc limit 1",'%'+b.strip()+'%'+a.strip()+'%')
     return r[0] if r else None
 for f,seeds in F.items():
-    ks=[]; print(f'\n##### {f}')
+    ks=[]; print(f'\n##### {f} ({len(seeds)} seeds)')
     for sd in seeds:
         k=key(sd)
         if not k: print('  ??',sd); continue
@@ -29,5 +31,5 @@ for f,seeds in F.items():
     # journal-balanced share of field (sum of seeds)
     print('  field share per 10k: theses', [round(x[1],1) for x in q(f"select w,sum(th) from s where person in ({ph}) group by 1 order by 1")], 'articles', [round(x[1],1) for x in q(f"select w,sum(art) from s where person in ({ph}) group by 1 order by 1")])
     # spread across journals: how many panel journals have >=2 citing articles; share of citing articles in top-3 journals
-    r3=q(f"""with j as (select w,journal,count(distinct item) n from h where kind='article' and person in ({ph}) group by all) select w,count(*) filter(where n>=2), round(sum(n) filter(where rk<=3)*1.0/sum(n),2), list(journal order by n desc)[1:3] from (select *,row_number() over(partition by w order by n desc) rk from j) group by 1 order by 1""")
+    r3=q(f"""with j as (select w,journal,count(distinct item) n from h where kind='article' and panel and person in ({ph}) group by all) select w,count(*) filter(where n>=2), round(sum(n) filter(where rk<=3)*1.0/sum(n),2), list(journal order by n desc)[1:3] from (select *,row_number() over(partition by w order by n desc) rk from j) group by 1 order by 1""")
     print('  journals with 2+ citing articles; share in top-3 journals:', [(x[1],x[2]) for x in r3]); print('  top journals last window:', r3[-1][3])
