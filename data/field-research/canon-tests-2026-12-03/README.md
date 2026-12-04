@@ -64,7 +64,7 @@ Share of citations going to the canon, out of sample (depth 10; depth 25 in brac
 
 Limits: 2020-22 articles are few (1,451) and sit at the edge of the parsed notes; the 1960s
 rest on 970 articles and extraction quality by decade has not been audited; the generalist
-flagships (AHR, Past & Present, EHR, CHR) are absent.
+flagships (American Historical Review, Past & Present, English Historical Review, Canadian Historical Review) are absent.
 
 ### Time-symmetric check (theses, full bibliographies, 100 splits, lists picked on 165 theses)
 

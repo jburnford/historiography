@@ -1,8 +1,15 @@
 # 11 What a citation does on the page
 
-**Claim.** About half the dissertations that cite a leading scholar do something with the
-argument; about a third cite the scholar in passing or only in the bibliography. The mix
-differs by scholar, and one of the eight we read (Beckert) is mostly cited in passing.
+*Corrected 2026-12-04 (claims ledger, referee report): Beckert's row now also given without the dissertations whose
+only link to him in our graph is a group-authored forum piece (7 of the 40 read); "mostly cited in passing" weakened to
+"about half"; the pooled "half engagement, a third courtesy" limited to the ten groups read; "all six disagreements were
+between neighbouring classes" corrected (five of six); every reader named as a language model.*
+
+**Claim.** In the ten groups of dissertations we read (eight scholars in English-language theses, two in Brazilian),
+about half the dissertations that cite the scholar do something with the argument; about a third cite the scholar in
+passing or only in the bibliography. These are ten chosen groups, so the pooled figure does not describe citation in
+general. The mix differs by scholar, and one of the eight (Beckert) is cited only in passing in about half of the
+dissertations that cite him.
 
 ## What was read
 
@@ -10,7 +17,7 @@ differs by scholar, and one of the eight we read (Beckert) is mostly cited in pa
 scholars in English-language theses (United States, Britain, English Canada), and 20 Brazilian
 theses each for Thompson and Foucault, read in Portuguese. Drawn by a fixed rule and weighted,
 so the shares below estimate all dissertations citing each scholar. For every place the scholar
-appears, a reader recorded what the citation does. Each dissertation is classed by the deepest
+appears, a language model (Claude Opus) recorded what the citation does. Each dissertation is classed by the deepest
 use found:
 
 - **Working:** the argument or concept is applied to the thesis's own evidence, carried to a new
@@ -34,13 +41,22 @@ use found:
 | Foucault, Brazilian theses | 20 | 60% | 15% | 25% | 40–80% |
 
 All 360: 183 working (51%), 69 framing (19%), 108 thin (30%), of which 32 bibliography only and
-3 not findable.
+3 not findable. These are counts pooled without weighting over the ten groups.
+
+**Beckert without the forum pieces.** In our graph Beckert's record is credited with two group-authored pieces: the
+*AHR* Conversation "On Transnational History" (six participants) and "Interchange: The History of Capitalism". For 7 of
+the 40 Beckert dissertations read, the only works of his that the graph records them citing are these pieces (6 the
+*AHR* Conversation, 1 the Interchange); 3 of the 7 were coded "not findable", 3 thin or bibliography only, 1 framing. Without
+those 7, the 33 remaining give: working 29%, framing 21%, thin 50% (weighted as above; range not recomputed). Part of the
+54% "thin" in the table is therefore a credit error in the graph, not how the dissertations use him. (The claims audit
+counted 4 such dissertations; the count of 7 comes from the graph-work titles listed for each sampled dissertation.)
 
 ## In plain terms
 
-A citation count is roughly half engagement and a third courtesy. For most of these scholars
-the ranges overlap, so they cannot be ranked against one another. Two things do stand out.
-Beckert is cited far more often than he is used. And Hartman and Johnson are rarely used merely
+For these ten groups, a citation is roughly half engagement and a third courtesy; whether that holds for other
+scholars has not been tested. For most of these scholars the ranges overlap, so they cannot be ranked against one
+another. Two things do stand out. Beckert is cited more often than he is used, even after the forum pieces are removed
+(working 29%). And Hartman and Johnson are rarely used merely
 to frame: a thesis either works with them or mentions them in passing.
 
 ## What the reading showed that counts cannot
@@ -61,9 +77,9 @@ to frame: a thesis either works with them or mentions them in passing.
 
 ## How far to trust it
 
-- **Agreement.** A second reader coded 54 of the pairs without seeing the first codes: same
-  class in 48 (89%). All six disagreements were between neighbouring classes. Every
-  bibliography-only finding was confirmed.
+- **Agreement.** A second pass by the same language model coded 54 of the pairs without seeing the first codes: same
+  class in 48 (89%). Five of the six disagreements were between neighbouring classes; one was "working" in the first
+  pass and "thin" in the second. Every bibliography-only finding was confirmed.
 - **But every reader was the same AI model** (Claude Opus), working from located passages and
   the pages around them, at a minute or two per dissertation. Agreement between two runs of one
   model shows consistency, not correctness. A historian reading a sample of 20 to 30 is the check
@@ -81,10 +97,11 @@ to frame: a thesis either works with them or mentions them in passing.
 
 ## What the reading found wrong in the graph
 
-Seen repeatedly, by different readers:
+Seen repeatedly, in different runs of the model:
 - Other people with the same surname counted as the scholar (the sociologist Jens Beckert;
   several Johnsons, Thompsons and Andersons).
-- A six-author journal forum credited to one participant.
+- A six-author journal forum credited to one participant (Beckert; see the counts above). Across all English theses of
+  2015–25, 21 of the 198 that the graph counts as citing Beckert reach him only through the two group pieces (sheet 02).
 - Editors credited with other people's chapters.
 - Books and reviews about a scholar credited to that scholar.
 - Works used in the text that the graph never linked (essays, lectures, interviews).
@@ -99,4 +116,6 @@ marked. Beckert at the bottom.
 
 `canon-tests-2026-12-03/citation-context/` (local only; per-dissertation notes name recent PhDs
 and are not in the public repository): `coded/packet-*-theses.csv`, `coded/agreement-second.md`,
-`sample-v1.csv`, `codebook-v1.md`.
+`sample-v1.csv`, `codebook-v1.md`. Weighted shares, and Beckert without the forum pieces, recomputed from the coded
+classes and sample weights only (no note or thesis text read): `canon-tests-2026-12-03/replication/verify_corrections_2026_12_04.py`
+(`verify-corrections-2026-12-04.txt`, section 3).

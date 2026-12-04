@@ -1,0 +1,29 @@
+== 1. 2000-04 English sample by country (theses with >=1 keyed person)
+[('CA', 130), ('GB', 119), ('US', 79)]
+== 2. Beckert p-1330, English theses by window: all / only via forum pieces / without those
+('2000-04', 1, 0, 1)
+('2005-09', 3, 0, 3)
+('2010-14', 25, 6, 19)
+('2015-19', 96, 11, 85)
+('2020-25', 102, 10, 92)
+forum-type works credited to p-1330 and theses citing them (all countries):
+[('<i>AHR</i>Conversation: On Transnational History', 2006, 38), ('Interchange: The History of Capitalism', 2014, 9)]
+== 3. Sheet 11 weighted shares (thin = thin + bibliography-only + not-visible)
+('Ann Laura Stoler', 'EN') 40 rows; weighted (40, {'working': 57, 'framing': 12, 'thin': 31})
+('Benedict Anderson', 'EN') 40 rows; weighted (39, {'working': 51, 'framing': 22, 'thin': 27})
+('E. P. Thompson', 'BR') 20 rows; weighted (20, {'working': 60, 'framing': 25, 'thin': 15})
+('E. P. Thompson', 'EN') 40 rows; weighted (40, {'working': 43, 'framing': 27, 'thin': 30})
+('Michel Foucault', 'BR') 20 rows; weighted (20, {'working': 60, 'framing': 15, 'thin': 25})
+('Michel Foucault', 'EN') 40 rows; weighted (40, {'working': 67, 'framing': 21, 'thin': 13})
+('Patrick Wolfe', 'EN') 40 rows; weighted (40, {'working': 56, 'framing': 30, 'thin': 13})
+('Saidiya Hartman', 'EN') 40 rows; weighted (40, {'working': 54, 'framing': 8, 'thin': 38})
+('Sven Beckert', 'EN') 40 rows; weighted (40, {'working': 26, 'framing': 20, 'thin': 54})
+('Walter Johnson', 'EN') 40 rows; weighted (40, {'working': 45, 'framing': 8, 'thin': 48})
+Beckert rows whose graph works are only forum pieces: 7 Counter({'not-visible': 3, 'thin': 2, 'framing': 1, 'bibliography-only': 1})
+Beckert without them: (33, {'working': 29, 'framing': 21, 'thin': 50}) unweighted bands: Counter({'thin': 16, 'working': 9, 'framing': 8})
+== 4. Sheet 04: journal set of rep_depth_pairs.py part 3 (English journals with 15+ articles carrying keyed people in every window 2000-25)
+59 journals:
+Acadiensis; Agricultural History; American Nineteenth Century History; Austrian History Yearbook; Bulletin of the History of Medicine; Central European History; Church History; Colonial Latin American Review; Contemporary European History; Environment and History; Environmental History; Ethnohistory; Explorations in Economic History; History Compass; History and Anthropology; History and Memory; History and Technology; History and Theory; History in Africa; History of Education Quarterly; History of Political Economy; History of the Human Sciences; Immigrants &amp; Minorities; International Review of Social History; Isis; Itinerario; Journal of Historical Sociology; Journal of Policy History; Journal of World History; Journal of the Economic and Social History of the Orient; Journal of the History of Economic Thought; Journal of the History of Ideas; Journal of the History of Sexuality; Journal of the History of the Behavioral Sciences; Labor History; Labour / Le Travail; Law and History Review; Media History; Pacific Historical Review; Renaissance Quarterly; Rethinking History; Revista de Historia Económica / Journal of Iberian and Latin American Economic History; Social Science History; Speculum; Technology and Culture; The British Journal for the History of Science; The Business History Review; The Economic History Review; The Historical Journal; The Journal of African American History; The Journal of African History; The Journal of American History; The Journal of Economic History; The Journal of Interdisciplinary History; The Journal of Modern History; The Public Historian; The Scottish Historical Review; The William and Mary Quarterly; Urban History
+parsed-note journals whose name contains "historical review" or "past", with years and article counts:
+[('Hispanic American Historical Review', 1955, 1979, 2), ('Pacific Historical Review', 1932, 2022, 1590), ('Scottish historical review/The Scottish historical review', 1994, 2020, 48), ('The Hispanic American Historical Review', 1918, 1999, 1182), ('The Mississippi Valley Historical Review', 1914, 1964, 757), ('The Scottish Historical Review', 1904, 2020, 765)]
+(no American Historical Review, Past & Present, English Historical Review or Canadian Historical Review among them)

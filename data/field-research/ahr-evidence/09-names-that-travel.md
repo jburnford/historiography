@@ -1,13 +1,18 @@
 # 09 Which names travel and which stay home
 
+*Corrected 2026-12-04 (claims ledger): small groups marked (Coulthard 48 citing items, Hinton 73); "the bigger the name
+the looser the neighbourhood" limited to the measure on which it holds; window end dates stated.*
+
 **Claim.** Most widely cited scholars are cited by a recognisable neighbourhood of readers, and
-the bigger the name the looser the neighbourhood. Once size is allowed for, few of the names we
+the bigger the name the looser the neighbourhood, on the measure of how alike the citing items are (on the second
+measure, how many citers sit inside the name's own field, the tendency is weak). Once size is allowed for, few of the names we
 looked at stand out: Edward Baptist and Elizabeth Hinton are read by unusually tight groups;
 Samuel Moyn and Foucault by slightly looser ones than their size predicts.
 
 ## Counts
 
-For each person with 40 or more citing items in 2015–25 (1,784 people), we asked how much the
+For each person with 40 or more citing items in 2015–25 (English-language theses 2015–25 and parsed articles 2015–22;
+1,784 people), we asked how much the
 items citing them resemble one another in what else they cite, and compared that with other
 people cited about as often.
 
@@ -41,6 +46,9 @@ cited that often. Being cited in many journals is mostly a matter of being cited
 - Whether a citation carries an argument or a courtesy cannot be seen here. The passage notes
   on Wolfe's 2006 article show both kinds in one sample.
 - Some people may be split across more than one record, which would understate their size.
+- Small groups: Coulthard rests on 48 citing items and Hinton on 73, so their placing is less certain than the others'.
+- Across all 1,784 people, size goes with looser readership clearly on how alike the citing items are, and only weakly
+  on how many citers sit inside the person's field.
 
 ## Figure idea
 
@@ -49,4 +57,5 @@ Scatter: number of citing items (horizontal) against tightness of readership (ve
 
 ## Source
 
-`canon-tests-2026-12-03/rebuild/ego_null.py`, `ego-null-named.csv`, `journal-spread.csv`.
+`canon-tests-2026-12-03/rebuild/ego_null.py`, `ego-null-named.csv`, `journal-spread.csv`. Size gradient:
+`canon-tests-2026-12-03/replication/rep_keys.py` (`out-rep_keys_misc-2026-12-04.txt`).

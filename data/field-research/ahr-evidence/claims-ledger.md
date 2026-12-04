@@ -6,6 +6,10 @@ The replication scripts are in `canon-tests-2026-12-03/replication/`. They are n
 `rep_shares.py`, `rep_depth_pairs.py`, `rep_canon.py`, `rep_sup.py`, `rep_sup_within.py`, `rep_people_intl.py`, `rep_misc.py`,
 `rep_keys.py`, and `make_ledger.py`, which writes the CSV. `literature.md` was not checked.
 
+*Added 2026-12-04, after the correction pass:* the CSV now has a `resolution` column (written by
+`replication/add_resolution_2026_12_04.py`; rerunning `make_ledger.py` would drop it) saying what was done about each
+claim. The corrections themselves, with old and new text and the file checked, are in `corrections-2026-12-04.md`.
+
 ## Counts
 
 | status against the named output | claims |

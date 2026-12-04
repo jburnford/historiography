@@ -1,6 +1,6 @@
 # Literature: what holds the historical discipline together?
 
-Annotated, checked reading list for the AHR article (citation graph of about 11,000 history PhD dissertations from the US, UK, Canada, Brazil and France, plus journal footnotes, 1960–2022).
+Annotated, checked reading list for the AHR article (citation graph of history PhD dissertations, mainly from the US, UK, Canada, Brazil and France, plus journal footnotes, 1960–2022). *Corrected 2026-12-04: this line said "about 11,000" dissertations. The analysis set with title codes is 17,538 theses (`canon-tests-2026-12-03/thesis-topics/summary.md`, all countries); 11,131 have 20 or more identified cited works (`supervision2/README.md`); each evidence sheet states its own set.*
 
 Compiled 2026-12-03. Every entry below was looked up on the web during compilation. Each entry ends with how much of the item was seen:
 
