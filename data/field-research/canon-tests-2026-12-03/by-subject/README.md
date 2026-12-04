@@ -2,7 +2,7 @@
 
 Every history PhD in the corpus now carries codes read from its title: period(s) studied, region(s) studied and
 subfield(s) (one primary, up to two secondary), from `../thesis-topics/topics.csv` (codebook v2). A second pass by a language model (blind to the first)
-coder agreed on period 86%, region 87% and primary subfield 82% of the time; one coder's primary is among the
+agreed on period 86%, region 87% and primary subfield 82% of the time; one coder's primary is among the
 other's three subfield codes 99% of the time (`../thesis-topics/validity.md`). So "shares at least one subfield
 code" is the safer test and "same primary subfield" is noisy. "Not determinable" never counts as a shared code.
 
