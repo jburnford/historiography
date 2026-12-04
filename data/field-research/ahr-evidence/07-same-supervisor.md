@@ -71,3 +71,59 @@ line at 1 ("no more alike than anyone else").
 
 `canon-tests-2026-12-03/supervision2/` (README.md, tables.txt, title-test.json,
 cluster-sweep.json, rare-works.json). First-round test: `canon-tests-2026-12-03/supervision_test.py`.
+
+## Added 2026-12-03: comparing within subject, using title codes
+
+Every thesis now carries codes from its title: the period studied, the region, and the
+subfield (a main one and up to two others). This lets us ask the question again with a
+different topic measure: compare a supervisor's students only with students who write on the
+same period, the same region and a shared subfield.
+
+**Do supervisors take (or steer) students onto the same subject?** Yes, strongly. Of 11,376
+pairs of a supervisor's students finishing within five years of each other, 2,250 (20%) share
+period, region and a subfield. Among other students of the same department in the same years
+it is 3 pairs in 100: six times less often. Same main subfield: 13% against 5%. Four in five
+pairs of a supervisor's students still differ on at least one of the three.
+
+**Within subject, how much more alike are their bibliographies?** Students compared with other
+students in the same country and language, within five years, with bibliographies of similar
+length, who share the codes listed:
+
+| Comparison students share … | Pairs of a supervisor's students | How much more alike |
+| --- | --- | --- |
+| period, region and a subfield | 2,202 | 2.1 times (2.0–2.2) |
+| the same, with every code the two students share | 1,919 | 1.6 times (1.5–1.7) |
+| … and the same main subfield | 422 | 1.5 times (1.35–1.65) |
+| … and the same institution | 175 | 1.3 times (1.2–1.55) |
+| … and title words at least as close as the pair's own | 119 | 1.1 times (0.9–1.3): not distinguishable from no difference |
+
+Counting each supervisor equally gives the same figures. By country, at the second step: United
+States 1.6, Canada 1.6, Britain 1.6, Brazil 1.6. The last two steps rest mostly on Brazilian
+pairs (122 of 175). English titles alone, with the same institution and title words at least
+as close (without the extra codes): 1.6 (1.2–2.1), on 40 pairs.
+
+Rarely cited works hold up better: at the same-institution step, 27% of a supervisor's pairs
+share a work cited by only two to five theses in the whole corpus, against 16% of matched
+pairs (1.7 times, range 1.25–2.2).
+
+**For scale** (English-language theses 2010–2025, each thesis's own author and supervisor
+removed from its list): of every 100 names one thesis cites, another thesis picked at random
+also cites 0.6. Two theses on the same period, place and theme: 4.2. A supervisor's two
+students: 6.4. A supervisor's two students on the same period, place and theme: 10. Two other
+students of that department on the same period, place and theme: 5.5.
+
+**In plain terms.** Most of what a supervisor's students share comes from writing on similar
+subjects, and they write on similar subjects far more often than their colleagues do. Compared
+with students on exactly the same subject, a supervisor's students still read somewhat more
+alike, about one and a third to one and a half times. The figure keeps falling as the match
+tightens, and at the very tightest comparison (few pairs, mostly Brazilian) the difference is
+no longer clear. This agrees with the 1.5 above and does not settle the question.
+
+**Still open.** Training and selection cannot be told apart. Matching on subject removes
+whatever the supervisor achieved by choosing or steering the subject; what remains fits a
+reading list passed on, and equally fits students choosing supervisors whose reading they
+already share. Title codes are a rough measure of subject (the main subfield is the least
+reliable code), and the comparison covers only the fifth of pairs who share all three codes.
+
+Source: `canon-tests-2026-12-03/by-subject/` (README.md sections 1 and 3, `sup-codes.json`,
+`sup-codes-tables.txt`, `overlap.json`).

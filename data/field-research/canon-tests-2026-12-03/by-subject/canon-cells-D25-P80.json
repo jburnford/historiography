@@ -1,0 +1,693 @@
+{
+ "D": 25,
+ "P": 80,
+ "NEQ": 80,
+ "MINCELL": 180,
+ "theses": 5239,
+ "people": 98698,
+ "by_country": {
+  "US": 2708,
+  "GB": 1425,
+  "CA": 1106
+ },
+ "cells": {
+  "subfield": {
+   "diplomatic_international": 193,
+   "economic_business": 211,
+   "gender_women": 210,
+   "intellectual": 344,
+   "medicine_health": 209,
+   "military": 276,
+   "political": 215,
+   "religion": 450
+  },
+  "period": {
+   "ancient": 220,
+   "c1914_1945": 1551,
+   "c1945_1990": 1605,
+   "early_modern": 1094,
+   "long_19th": 1654,
+   "medieval": 494,
+   "since_1990": 404
+  },
+  "region": {
+   "britain_ireland": 916,
+   "canada": 530,
+   "east_asia": 315,
+   "france": 228,
+   "german_central_europe": 277,
+   "global_transnational": 274,
+   "middle_east_north_africa": 320,
+   "russia_eastern_europe": 231,
+   "united_states": 1391
+  }
+ },
+ "named": {
+  "top_overlap_between_halves": 77,
+  "cells_used": {
+   "subfield": [
+    "diplomatic_international",
+    "economic_business",
+    "gender_women",
+    "intellectual",
+    "medicine_health",
+    "military",
+    "political",
+    "religion"
+   ],
+   "period": [
+    "ancient",
+    "c1914_1945",
+    "c1945_1990",
+    "early_modern",
+    "long_19th",
+    "medieval",
+    "since_1990"
+   ],
+   "region": [
+    "britain_ireland",
+    "canada",
+    "east_asia",
+    "france",
+    "german_central_europe",
+    "global_transnational",
+    "middle_east_north_africa",
+    "russia_eastern_europe",
+    "united_states"
+   ]
+  },
+  "breadth_corr_between_directions": {
+   "period": 0.885,
+   "region": 0.914,
+   "subfield": 0.665
+  }
+ },
+ "transfer": {
+  "subfield": {
+   "cells": [
+    "diplomatic_international",
+    "economic_business",
+    "gender_women",
+    "intellectual",
+    "medicine_health",
+    "military",
+    "political",
+    "religion"
+   ],
+   "share_pct": {
+    "own_mean": 2.231,
+    "own_ci": [
+     2.071,
+     2.37
+    ],
+    "elsewhere_mean": 0.459,
+    "elsewhere_ci": [
+     0.4,
+     0.524
+    ],
+    "pooled_mean": 0.892,
+    "pooled_ci": [
+     0.688,
+     1.065
+    ],
+    "own_over_elsewhere": 4.85,
+    "own_over_elsewhere_ci": [
+     4.271,
+     5.557
+    ],
+    "pooled_over_own": 0.4,
+    "pooled_over_own_ci": [
+     0.305,
+     0.483
+    ],
+    "pooled_wholehalf_mean": 1.255,
+    "pooled_wholehalf_ci": [
+     1.143,
+     1.349
+    ],
+    "pooled_wholehalf_over_own": 0.56,
+    "pooled_wholehalf_over_own_ci": [
+     0.511,
+     0.619
+    ],
+    "per_cell": {
+     "diplomatic_international": {
+      "own": 2.579,
+      "list_elsewhere": 0.403,
+      "pooled_here": 0.817,
+      "pooled_wholehalf_here": 1.018,
+      "others_lists_here": 0.436
+     },
+     "economic_business": {
+      "own": 2.129,
+      "list_elsewhere": 0.386,
+      "pooled_here": 0.906,
+      "pooled_wholehalf_here": 1.455,
+      "others_lists_here": 0.434
+     },
+     "gender_women": {
+      "own": 2.27,
+      "list_elsewhere": 0.524,
+      "pooled_here": 1.094,
+      "pooled_wholehalf_here": 1.746,
+      "others_lists_here": 0.453
+     },
+     "intellectual": {
+      "own": 2.029,
+      "list_elsewhere": 0.68,
+      "pooled_here": 1.031,
+      "pooled_wholehalf_here": 1.5,
+      "others_lists_here": 0.55
+     },
+     "medicine_health": {
+      "own": 3.807,
+      "list_elsewhere": 0.274,
+      "pooled_here": 1.144,
+      "pooled_wholehalf_here": 1.453,
+      "others_lists_here": 0.583
+     },
+     "military": {
+      "own": 2.423,
+      "list_elsewhere": 0.353,
+      "pooled_here": 0.695,
+      "pooled_wholehalf_here": 0.829,
+      "others_lists_here": 0.416
+     },
+     "political": {
+      "own": 0.888,
+      "list_elsewhere": 0.59,
+      "pooled_here": 0.718,
+      "pooled_wholehalf_here": 1.011,
+      "others_lists_here": 0.411
+     },
+     "religion": {
+      "own": 1.729,
+      "list_elsewhere": 0.465,
+      "pooled_here": 0.733,
+      "pooled_wholehalf_here": 1.022,
+      "others_lists_here": 0.392
+     }
+    }
+   },
+   "reach_pct": {
+    "own_mean": 38.289,
+    "own_ci": [
+     36.109,
+     40.494
+    ],
+    "elsewhere_mean": 10.286,
+    "elsewhere_ci": [
+     8.813,
+     11.653
+    ],
+    "pooled_mean": 19.114,
+    "pooled_ci": [
+     15.216,
+     22.2
+    ],
+    "own_over_elsewhere": 3.72,
+    "own_over_elsewhere_ci": [
+     3.292,
+     4.255
+    ],
+    "pooled_over_own": 0.5,
+    "pooled_over_own_ci": [
+     0.397,
+     0.59
+    ],
+    "pooled_wholehalf_mean": 25.112,
+    "pooled_wholehalf_ci": [
+     23.32,
+     26.607
+    ],
+    "pooled_wholehalf_over_own": 0.66,
+    "pooled_wholehalf_over_own_ci": [
+     0.604,
+     0.709
+    ],
+    "per_cell": {
+     "diplomatic_international": {
+      "own": 42.254,
+      "list_elsewhere": 8.656,
+      "pooled_here": 17.846,
+      "pooled_wholehalf_here": 21.287,
+      "others_lists_here": 9.951
+     },
+     "economic_business": {
+      "own": 38.553,
+      "list_elsewhere": 8.802,
+      "pooled_here": 19.369,
+      "pooled_wholehalf_here": 28.671,
+      "others_lists_here": 9.538
+     },
+     "gender_women": {
+      "own": 41.63,
+      "list_elsewhere": 11.723,
+      "pooled_here": 23.382,
+      "pooled_wholehalf_here": 33.607,
+      "others_lists_here": 10.375
+     },
+     "intellectual": {
+      "own": 37.046,
+      "list_elsewhere": 14.98,
+      "pooled_here": 21.707,
+      "pooled_wholehalf_here": 28.876,
+      "others_lists_here": 12.2
+     },
+     "medicine_health": {
+      "own": 56.478,
+      "list_elsewhere": 6.374,
+      "pooled_here": 24.446,
+      "pooled_wholehalf_here": 29.511,
+      "others_lists_here": 12.962
+     },
+     "military": {
+      "own": 39.423,
+      "list_elsewhere": 7.963,
+      "pooled_here": 15.192,
+      "pooled_wholehalf_here": 17.714,
+      "others_lists_here": 9.275
+     },
+     "political": {
+      "own": 18.601,
+      "list_elsewhere": 13.255,
+      "pooled_here": 15.319,
+      "pooled_wholehalf_here": 20.604,
+      "others_lists_here": 9.141
+     },
+     "religion": {
+      "own": 32.425,
+      "list_elsewhere": 10.53,
+      "pooled_here": 15.627,
+      "pooled_wholehalf_here": 20.55,
+      "others_lists_here": 8.843
+     }
+    }
+   }
+  },
+  "period": {
+   "cells": [
+    "ancient",
+    "c1914_1945",
+    "c1945_1990",
+    "early_modern",
+    "long_19th",
+    "medieval",
+    "since_1990"
+   ],
+   "share_pct": {
+    "own_mean": 2.166,
+    "own_ci": [
+     1.966,
+     2.35
+    ],
+    "elsewhere_mean": 0.656,
+    "elsewhere_ci": [
+     0.577,
+     0.747
+    ],
+    "pooled_mean": 1.051,
+    "pooled_ci": [
+     0.831,
+     1.294
+    ],
+    "own_over_elsewhere": 3.3,
+    "own_over_elsewhere_ci": [
+     2.923,
+     3.747
+    ],
+    "pooled_over_own": 0.49,
+    "pooled_over_own_ci": [
+     0.382,
+     0.597
+    ],
+    "pooled_wholehalf_mean": 1.486,
+    "pooled_wholehalf_ci": [
+     1.347,
+     1.639
+    ],
+    "pooled_wholehalf_over_own": 0.69,
+    "pooled_wholehalf_over_own_ci": [
+     0.623,
+     0.765
+    ],
+    "per_cell": {
+     "ancient": {
+      "own": 4.22,
+      "list_elsewhere": 0.138,
+      "pooled_here": 0.565,
+      "pooled_wholehalf_here": 0.791,
+      "others_lists_here": 0.468
+     },
+     "c1914_1945": {
+      "own": 1.511,
+      "list_elsewhere": 0.94,
+      "pooled_here": 1.335,
+      "pooled_wholehalf_here": 1.841,
+      "others_lists_here": 0.777
+     },
+     "c1945_1990": {
+      "own": 1.642,
+      "list_elsewhere": 0.909,
+      "pooled_here": 1.328,
+      "pooled_wholehalf_here": 1.866,
+      "others_lists_here": 0.803
+     },
+     "early_modern": {
+      "own": 1.692,
+      "list_elsewhere": 0.515,
+      "pooled_here": 0.862,
+      "pooled_wholehalf_here": 1.223,
+      "others_lists_here": 0.532
+     },
+     "long_19th": {
+      "own": 1.673,
+      "list_elsewhere": 0.951,
+      "pooled_here": 1.338,
+      "pooled_wholehalf_here": 1.89,
+      "others_lists_here": 0.735
+     },
+     "medieval": {
+      "own": 2.461,
+      "list_elsewhere": 0.244,
+      "pooled_here": 0.498,
+      "pooled_wholehalf_here": 0.669,
+      "others_lists_here": 0.423
+     },
+     "since_1990": {
+      "own": 1.966,
+      "list_elsewhere": 0.898,
+      "pooled_here": 1.433,
+      "pooled_wholehalf_here": 2.121,
+      "others_lists_here": 0.857
+     }
+    }
+   },
+   "reach_pct": {
+    "own_mean": 38.169,
+    "own_ci": [
+     35.421,
+     40.977
+    ],
+    "elsewhere_mean": 13.849,
+    "elsewhere_ci": [
+     12.254,
+     15.471
+    ],
+    "pooled_mean": 21.802,
+    "pooled_ci": [
+     18.168,
+     25.927
+    ],
+    "own_over_elsewhere": 2.76,
+    "own_over_elsewhere_ci": [
+     2.492,
+     3.063
+    ],
+    "pooled_over_own": 0.57,
+    "pooled_over_own_ci": [
+     0.462,
+     0.678
+    ],
+    "pooled_wholehalf_mean": 28.603,
+    "pooled_wholehalf_ci": [
+     26.251,
+     31.092
+    ],
+    "pooled_wholehalf_over_own": 0.75,
+    "pooled_wholehalf_over_own_ci": [
+     0.693,
+     0.82
+    ],
+    "per_cell": {
+     "ancient": {
+      "own": 58.705,
+      "list_elsewhere": 2.944,
+      "pooled_here": 12.318,
+      "pooled_wholehalf_here": 16.113,
+      "others_lists_here": 10.315
+     },
+     "c1914_1945": {
+      "own": 30.178,
+      "list_elsewhere": 19.554,
+      "pooled_here": 27.081,
+      "pooled_wholehalf_here": 34.485,
+      "others_lists_here": 16.062
+     },
+     "c1945_1990": {
+      "own": 32.411,
+      "list_elsewhere": 18.877,
+      "pooled_here": 27.102,
+      "pooled_wholehalf_here": 35.251,
+      "others_lists_here": 16.415
+     },
+     "early_modern": {
+      "own": 33.19,
+      "list_elsewhere": 11.701,
+      "pooled_here": 18.729,
+      "pooled_wholehalf_here": 25.248,
+      "others_lists_here": 11.731
+     },
+     "long_19th": {
+      "own": 33.108,
+      "list_elsewhere": 19.848,
+      "pooled_here": 27.32,
+      "pooled_wholehalf_here": 36.031,
+      "others_lists_here": 15.511
+     },
+     "medieval": {
+      "own": 42.984,
+      "list_elsewhere": 5.433,
+      "pooled_here": 11.146,
+      "pooled_wholehalf_here": 14.362,
+      "others_lists_here": 9.337
+     },
+     "since_1990": {
+      "own": 36.603,
+      "list_elsewhere": 18.586,
+      "pooled_here": 28.92,
+      "pooled_wholehalf_here": 38.733,
+      "others_lists_here": 17.57
+     }
+    }
+   }
+  },
+  "region": {
+   "cells": [
+    "britain_ireland",
+    "canada",
+    "east_asia",
+    "france",
+    "german_central_europe",
+    "global_transnational",
+    "middle_east_north_africa",
+    "russia_eastern_europe",
+    "united_states"
+   ],
+   "share_pct": {
+    "own_mean": 3.122,
+    "own_ci": [
+     2.923,
+     3.298
+    ],
+    "elsewhere_mean": 0.689,
+    "elsewhere_ci": [
+     0.596,
+     0.783
+    ],
+    "pooled_mean": 1.212,
+    "pooled_ci": [
+     0.946,
+     1.443
+    ],
+    "own_over_elsewhere": 4.53,
+    "own_over_elsewhere_ci": [
+     4.047,
+     5.18
+    ],
+    "pooled_over_own": 0.39,
+    "pooled_over_own_ci": [
+     0.301,
+     0.465
+    ],
+    "pooled_wholehalf_mean": 1.693,
+    "pooled_wholehalf_ci": [
+     1.591,
+     1.807
+    ],
+    "pooled_wholehalf_over_own": 0.54,
+    "pooled_wholehalf_over_own_ci": [
+     0.502,
+     0.591
+    ],
+    "per_cell": {
+     "britain_ireland": {
+      "own": 1.579,
+      "list_elsewhere": 0.644,
+      "pooled_here": 0.847,
+      "pooled_wholehalf_here": 1.206,
+      "others_lists_here": 0.425
+     },
+     "canada": {
+      "own": 4.194,
+      "list_elsewhere": 0.461,
+      "pooled_here": 1.372,
+      "pooled_wholehalf_here": 1.795,
+      "others_lists_here": 0.722
+     },
+     "east_asia": {
+      "own": 4.694,
+      "list_elsewhere": 0.505,
+      "pooled_here": 1.458,
+      "pooled_wholehalf_here": 1.887,
+      "others_lists_here": 0.869
+     },
+     "france": {
+      "own": 2.314,
+      "list_elsewhere": 0.772,
+      "pooled_here": 1.077,
+      "pooled_wholehalf_here": 1.595,
+      "others_lists_here": 0.584
+     },
+     "german_central_europe": {
+      "own": 3.394,
+      "list_elsewhere": 0.753,
+      "pooled_here": 1.144,
+      "pooled_wholehalf_here": 1.641,
+      "others_lists_here": 0.747
+     },
+     "global_transnational": {
+      "own": 2.253,
+      "list_elsewhere": 1.237,
+      "pooled_here": 1.354,
+      "pooled_wholehalf_here": 1.926,
+      "others_lists_here": 0.792
+     },
+     "middle_east_north_africa": {
+      "own": 3.231,
+      "list_elsewhere": 0.771,
+      "pooled_here": 1.373,
+      "pooled_wholehalf_here": 1.917,
+      "others_lists_here": 0.788
+     },
+     "russia_eastern_europe": {
+      "own": 4.386,
+      "list_elsewhere": 0.531,
+      "pooled_here": 1.237,
+      "pooled_wholehalf_here": 1.753,
+      "others_lists_here": 0.833
+     },
+     "united_states": {
+      "own": 2.054,
+      "list_elsewhere": 0.53,
+      "pooled_here": 1.043,
+      "pooled_wholehalf_here": 1.515,
+      "others_lists_here": 0.444
+     }
+    }
+   },
+   "reach_pct": {
+    "own_mean": 47.623,
+    "own_ci": [
+     45.728,
+     49.667
+    ],
+    "elsewhere_mean": 14.877,
+    "elsewhere_ci": [
+     13.082,
+     16.669
+    ],
+    "pooled_mean": 25.019,
+    "pooled_ci": [
+     20.57,
+     28.859
+    ],
+    "own_over_elsewhere": 3.2,
+    "own_over_elsewhere_ci": [
+     2.898,
+     3.579
+    ],
+    "pooled_over_own": 0.53,
+    "pooled_over_own_ci": [
+     0.434,
+     0.6
+    ],
+    "pooled_wholehalf_mean": 32.358,
+    "pooled_wholehalf_ci": [
+     30.884,
+     34.077
+    ],
+    "pooled_wholehalf_over_own": 0.68,
+    "pooled_wholehalf_over_own_ci": [
+     0.638,
+     0.727
+    ],
+    "per_cell": {
+     "britain_ireland": {
+      "own": 30.873,
+      "list_elsewhere": 14.368,
+      "pooled_here": 17.931,
+      "pooled_wholehalf_here": 23.615,
+      "others_lists_here": 9.506
+     },
+     "canada": {
+      "own": 61.473,
+      "list_elsewhere": 10.237,
+      "pooled_here": 28.522,
+      "pooled_wholehalf_here": 34.991,
+      "others_lists_here": 16.122
+     },
+     "east_asia": {
+      "own": 61.76,
+      "list_elsewhere": 11.261,
+      "pooled_here": 29.677,
+      "pooled_wholehalf_here": 35.684,
+      "others_lists_here": 18.601
+     },
+     "france": {
+      "own": 40.719,
+      "list_elsewhere": 17.007,
+      "pooled_here": 22.894,
+      "pooled_wholehalf_here": 30.889,
+      "others_lists_here": 13.077
+     },
+     "german_central_europe": {
+      "own": 51.445,
+      "list_elsewhere": 16.208,
+      "pooled_here": 23.794,
+      "pooled_wholehalf_here": 31.505,
+      "others_lists_here": 16.073
+     },
+     "global_transnational": {
+      "own": 40.363,
+      "list_elsewhere": 24.928,
+      "pooled_here": 27.553,
+      "pooled_wholehalf_here": 35.703,
+      "others_lists_here": 16.598
+     },
+     "middle_east_north_africa": {
+      "own": 45.708,
+      "list_elsewhere": 16.432,
+      "pooled_here": 27.493,
+      "pooled_wholehalf_here": 34.932,
+      "others_lists_here": 16.595
+     },
+     "russia_eastern_europe": {
+      "own": 58.807,
+      "list_elsewhere": 11.605,
+      "pooled_here": 25.253,
+      "pooled_wholehalf_here": 33.542,
+      "others_lists_here": 17.399
+     },
+     "united_states": {
+      "own": 37.457,
+      "list_elsewhere": 11.85,
+      "pooled_here": 22.051,
+      "pooled_wholehalf_here": 30.359,
+      "others_lists_here": 9.924
+     }
+    }
+   }
+  }
+ }
+}
