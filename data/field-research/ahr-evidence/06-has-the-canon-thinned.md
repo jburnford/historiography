@@ -2,8 +2,9 @@
 
 **Claim.** In journal articles the most-cited names have taken a shrinking share of footnotes
 for sixty years, with most of the fall before 2000. In dissertations since 2000 there is no
-measurable thinning: the leading hundred names take the same share now as then, but they are
-partly different names.
+firm evidence either way: by our records the leading hundred names take the same share now as
+then, but a hand check of printed bibliographies points to a fall of about a quarter that the
+sample is too small to confirm. The names are partly different in any case.
 
 ## Counts
 
@@ -62,10 +63,26 @@ measuring error a historian can follow:
 
 ## Open
 
-- **The largest gap is unaudited.** Only 63% of printed bibliography entries in 2000–04 theses
-  became usable records, against 80% later. Whether the missing early entries are ordinary or
-  famous works has not been checked; it needs a hand comparison of about 30 theses per period
-  and country against their printed bibliographies.
+- **The hand audit of printed bibliographies (added 2026-12-03) cuts against "no thinning".**
+  120 theses, 25 printed entries each, plus every entry by a top-100 name:
+
+  | Share of entries by the period's top 100 | 2000–04 | 2020–25 |
+  | --- | --- | --- |
+  | As printed in the bibliography | 2.31% (range 1.7–3.0) | 1.76% (range 1.2–2.3) |
+  | As captured in our records | 2.38% | 2.23% |
+
+  Printed, the share falls by about a quarter (−0.55 points; range −1.47 to +0.27, so it
+  includes no change). Our records show almost none of that fall, because by 2020–25 they
+  capture works by leading names almost completely (97%) while a fifth of printed entries
+  (archives, newspapers, web pages, entries with no author) never enter the count. In 2000–04
+  the capture of scholarship was much poorer (59%, against 91% later) but hit famous and
+  ordinary works alike. So the early figure is about right and the late figure is inflated by
+  about a quarter.
+- **What can be said:** the thesis canon's share is somewhere between flat and a quarter lower.
+  Neither "collapsed" nor "held firm" is supported. A larger hand audit (about 400 theses) would
+  be needed to tell the two apart.
+- Early bibliographies were lost mainly to layout and poor scans (35% of lost entries); late
+  ones to entries that are not scholarship (35%).
 - The 2000–04 samples are small (76 theses each for the United States and Britain in the
   equal-size design), so a moderate real decline could hide inside the ranges above.
 - Overall concentration of citations (all names, not only the top hundred) was somewhat higher
@@ -82,3 +99,4 @@ a flat band showing the range.
 
 `canon-tests-2026-12-03/rebuild/README.md` (verdicts 1–5) and
 `canon-tests-2026-12-03/matching-audit/README.md` (name route, capture, Sol sample).
+Printed-bibliography audit: `canon-tests-2026-12-03/bibliography-audit/tables.md` (local only).
