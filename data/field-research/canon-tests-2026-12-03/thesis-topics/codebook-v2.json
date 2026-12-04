@@ -1,0 +1,508 @@
+{
+ "version": "v2 (2026-12-03)",
+ "purpose": "Code history doctoral theses by period studied, region studied and subfield from the TITLE ONLY, as a topic control independent of citations. Adapted from data/field-research/topic-model-2026-10-31/subfields.json (draft of 2026-10-31). v2 applies the pilot's recommended changes (see recommendations.md).",
+ "rules": [
+  "Code what the thesis studies, not where it was written. The awarding country is context only; never code it as the region unless the title points there or the title is about an unnamed local subject that can only be that country (then confidence at most medium).",
+  "period: up to 3 codes. Code every bin the stated or clearly implied span overlaps. Use many_periods when the span crosses 4 or more bins or is explicitly long-run. Use not_determinable alone when no period can be inferred.",
+  "region: up to 3 codes. Use global_transnational only for explicitly global, world or multi-continent subjects; atlantic_world for explicitly Atlantic subjects. Use not_determinable alone when no place can be inferred.",
+  "place: the most specific places named or unambiguously implied in the title, in English, separated by '; ' (empty string if none).",
+  "confidence: high = title states subject, place and period plainly; medium = one facet inferred; low = mostly guessed.",
+  "primary: exactly one subfield code, the subfield the thesis would most likely be shelved under. social and cultural may NOT be primary; they are secondary-only. If the title gives no subject at all, primary = not_determinable. secondary: 0 to 2 further codes, not repeating primary.",
+  "political is now narrow (parties, elections, leaders, legislatures, high politics). Government machinery, bureaucracy, public finance and policy implementation go to state_administration; protest, activism, reform and social movements go to activism_social_movements.",
+  "region_basis: named = a place in the region is named in the title; inferred = region inferred from a person, institution, event or language in the title (or, for an unnamed local subject, the awarding country); not_determinable = region code is not_determinable.",
+  "uninformative: true when the title alone gives too little to code at least two of the three facets (for example a metaphorical title with no subtitle).",
+  "not_history: true when the title suggests the thesis is not a history thesis at all (for example present-day law, management, engineering, medicine or education practice with no historical subject). Still code it as best you can."
+ ],
+ "period": [
+  {
+   "code": "ancient",
+   "label": "Ancient",
+   "definition": "To about 500 CE."
+  },
+  {
+   "code": "medieval",
+   "label": "Medieval",
+   "definition": "About 500 to 1500."
+  },
+  {
+   "code": "early_modern",
+   "label": "Early modern",
+   "definition": "About 1500 to 1800."
+  },
+  {
+   "code": "long_19th",
+   "label": "Long nineteenth century",
+   "definition": "About 1800 to 1914."
+  },
+  {
+   "code": "c1914_1945",
+   "label": "1914 to 1945",
+   "definition": "First World War, interwar years and Second World War."
+  },
+  {
+   "code": "c1945_1990",
+   "label": "1945 to 1990",
+   "definition": "Postwar decades and the Cold War."
+  },
+  {
+   "code": "since_1990",
+   "label": "Since 1990",
+   "definition": "1990 to the present."
+  },
+  {
+   "code": "many_periods",
+   "label": "Spans many periods",
+   "definition": "Long-run study crossing four or more of the bins above."
+  },
+  {
+   "code": "not_determinable",
+   "label": "Not determinable",
+   "definition": "No period can be inferred from the title."
+  }
+ ],
+ "region": [
+  {
+   "code": "canada",
+   "label": "Canada",
+   "definition": "Canada and its predecessors (New France, British North America), including Quebec and the North."
+  },
+  {
+   "code": "united_states",
+   "label": "United States",
+   "definition": "The United States and the colonies that became it."
+  },
+  {
+   "code": "britain_ireland",
+   "label": "Britain and Ireland",
+   "definition": "England, Scotland, Wales and Ireland."
+  },
+  {
+   "code": "france",
+   "label": "France",
+   "definition": "France (metropolitan) and its regions."
+  },
+  {
+   "code": "german_central_europe",
+   "label": "German lands and Central Europe",
+   "definition": "Germany, Austria, Switzerland, the Holy Roman Empire, Habsburg Central Europe, Czech lands."
+  },
+  {
+   "code": "low_countries_nordic",
+   "label": "Low Countries and Nordic countries",
+   "definition": "Netherlands, Belgium, Luxembourg, Scandinavia, Finland, Iceland, the Baltic Sea world."
+  },
+  {
+   "code": "iberia",
+   "label": "Iberia",
+   "definition": "Spain and Portugal (metropolitan)."
+  },
+  {
+   "code": "italy",
+   "label": "Italy",
+   "definition": "Italy and its predecessor states, including Rome as a city."
+  },
+  {
+   "code": "greece_balkans",
+   "label": "Greece and the Balkans",
+   "definition": "Greece (ancient and modern), the Balkans, Byzantium, Ottoman Europe."
+  },
+  {
+   "code": "russia_eastern_europe",
+   "label": "Russia, USSR and Eastern Europe",
+   "definition": "Russia, the Soviet Union, Poland, Ukraine, the Baltic states, Hungary and Central Asia."
+  },
+  {
+   "code": "mediterranean",
+   "label": "Mediterranean world",
+   "definition": "The Mediterranean as a whole, including the Roman Empire or classical world when not one country."
+  },
+  {
+   "code": "europe_general",
+   "label": "Europe (general)",
+   "definition": "Europe as a whole or several European regions together."
+  },
+  {
+   "code": "mexico",
+   "label": "Mexico",
+   "definition": "Mexico and New Spain's Mexican core."
+  },
+  {
+   "code": "spanish_america",
+   "label": "Spanish America (other)",
+   "definition": "Spanish-speaking Central and South America other than Mexico; Latin America in general."
+  },
+  {
+   "code": "brazil",
+   "label": "Brazil",
+   "definition": "Brazil, colonial and national."
+  },
+  {
+   "code": "caribbean",
+   "label": "Caribbean",
+   "definition": "Caribbean islands and the Guianas."
+  },
+  {
+   "code": "west_africa",
+   "label": "West Africa",
+   "definition": "West Africa and the Sahel."
+  },
+  {
+   "code": "central_east_africa",
+   "label": "Central and East Africa",
+   "definition": "Central Africa, East Africa and the Horn."
+  },
+  {
+   "code": "southern_africa",
+   "label": "Southern Africa",
+   "definition": "South Africa and its neighbours; Africa in general goes here only if southern, else use the closest region."
+  },
+  {
+   "code": "middle_east_north_africa",
+   "label": "Middle East and North Africa",
+   "definition": "The Arab world, Iran, Turkey and Anatolia, Israel/Palestine, the Ottoman Empire as a whole, North Africa."
+  },
+  {
+   "code": "south_asia",
+   "label": "South Asia",
+   "definition": "India, Pakistan, Bangladesh, Sri Lanka, Nepal."
+  },
+  {
+   "code": "east_asia",
+   "label": "East Asia",
+   "definition": "China, Japan, Korea, Taiwan, Mongolia."
+  },
+  {
+   "code": "southeast_asia",
+   "label": "Southeast Asia",
+   "definition": "Indonesia, the Philippines, Vietnam, Thailand, Malaysia and neighbours."
+  },
+  {
+   "code": "oceania",
+   "label": "Oceania",
+   "definition": "Australia, New Zealand and the Pacific Islands."
+  },
+  {
+   "code": "atlantic_world",
+   "label": "Atlantic world",
+   "definition": "Explicitly Atlantic subjects linking Europe, Africa and the Americas."
+  },
+  {
+   "code": "global_transnational",
+   "label": "Global or transnational",
+   "definition": "World, global or multi-continent subjects; international organisations."
+  },
+  {
+   "code": "not_determinable",
+   "label": "Not determinable",
+   "definition": "No region can be inferred from the title."
+  }
+ ],
+ "subfield": [
+  {
+   "code": "political",
+   "label": "Political (parties, elections, leaders)",
+   "definition": "Parties, elections, political leaders, legislatures, high politics and contests for political power.",
+   "draft": "political (narrowed in v2)"
+  },
+  {
+   "code": "state_administration",
+   "label": "State and administration",
+   "definition": "Government machinery: bureaucracy, civil service, public finance and taxation, local government, policy-making and implementation, state formation.",
+   "draft": "(v2, split from political)"
+  },
+  {
+   "code": "activism_social_movements",
+   "label": "Activism and social movements",
+   "definition": "Protest, radicalism, reform campaigns, revolutionary and civil-rights movements, activists and organised dissent.",
+   "draft": "(v2, split from political)"
+  },
+  {
+   "code": "diplomatic_international",
+   "label": "Diplomatic and international",
+   "definition": "Relations between states: diplomacy, foreign policy, treaties, international organisations, alliances.",
+   "draft": "diplomatic_international"
+  },
+  {
+   "code": "military",
+   "label": "Military and war",
+   "definition": "War, armed forces, soldiers and veterans, strategy, conscription and societies at war.",
+   "draft": "military"
+  },
+  {
+   "code": "economic_business",
+   "label": "Economic and business",
+   "definition": "Economies, trade, markets, money, finance, industrialisation, firms, merchants and enterprise.",
+   "draft": "economic + business"
+  },
+  {
+   "code": "labour",
+   "label": "Labour and working class",
+   "definition": "Workers and work, trade unions, strikes, labour movements and working-class life.",
+   "draft": "labour"
+  },
+  {
+   "code": "social",
+   "label": "Social",
+   "definition": "Social structure and everyday life: class, communities, demography, poverty, welfare and social institutions.",
+   "draft": "social",
+   "secondary_only": true
+  },
+  {
+   "code": "cultural",
+   "label": "Cultural",
+   "definition": "Meanings, representations, symbols, rituals, identities and popular culture.",
+   "draft": "cultural",
+   "secondary_only": true
+  },
+  {
+   "code": "intellectual",
+   "label": "Intellectual and ideas",
+   "definition": "Ideas, thinkers, texts, political thought, philosophy, ideologies and intellectual networks.",
+   "draft": "intellectual"
+  },
+  {
+   "code": "religion",
+   "label": "Religion",
+   "definition": "Religion, churches, clergy, missions, belief and devotion, religious communities, secularisation.",
+   "draft": "religious"
+  },
+  {
+   "code": "gender_women",
+   "label": "Gender and women",
+   "definition": "Women's lives, work and activism; masculinity and femininity; gender relations and gendered power.",
+   "draft": "women + gender"
+  },
+  {
+   "code": "sexuality_queer",
+   "label": "Sexuality and queer",
+   "definition": "Sexuality, sexual regulation and LGBTQ lives.",
+   "draft": "sexuality_queer"
+  },
+  {
+   "code": "family_childhood",
+   "label": "Family and childhood",
+   "definition": "Families, households, marriage, children, childhood, youth and generations.",
+   "draft": "family_childhood"
+  },
+  {
+   "code": "race_ethnicity",
+   "label": "Race and ethnicity",
+   "definition": "Race and racism, racial thought, Black history, ethnic communities and ethnic identity.",
+   "draft": "race_black + ethnicity part of migration_ethnicity"
+  },
+  {
+   "code": "slavery",
+   "label": "Slavery and emancipation",
+   "definition": "Enslavement, slave trades, enslaved people's lives and resistance, abolition and emancipation.",
+   "draft": "slavery"
+  },
+  {
+   "code": "indigenous",
+   "label": "Indigenous",
+   "definition": "Indigenous peoples' histories, nations, communities, treaties, land and governance.",
+   "draft": "indigenous"
+  },
+  {
+   "code": "settler_colonialism",
+   "label": "Settler colonialism",
+   "definition": "Settler societies and dispossession: land taking, settlement, removal, settler state formation.",
+   "draft": "settler_colonialism"
+  },
+  {
+   "code": "empire_colonial",
+   "label": "Empire and colonialism",
+   "definition": "Empires, colonial rule and administration, imperial networks, anti-colonialism and decolonisation.",
+   "draft": "colonial_imperial"
+  },
+  {
+   "code": "migration_diaspora",
+   "label": "Migration and diaspora",
+   "definition": "Immigrants, emigrants, refugees, diasporas, exile and migration policy.",
+   "draft": "migration part of migration_ethnicity"
+  },
+  {
+   "code": "urban",
+   "label": "Urban",
+   "definition": "Cities and towns: urban growth, planning, neighbourhoods, municipal politics and urban life.",
+   "draft": "urban"
+  },
+  {
+   "code": "rural_agrarian",
+   "label": "Rural and agrarian",
+   "definition": "Farming, peasants, land tenure, rural communities and agrarian change.",
+   "draft": "rural_agricultural"
+  },
+  {
+   "code": "environmental",
+   "label": "Environmental",
+   "definition": "People and the natural world: land, water, climate, animals, resources, conservation.",
+   "draft": "environmental"
+  },
+  {
+   "code": "science",
+   "label": "Science",
+   "definition": "Scientific knowledge, scientists, scientific institutions, expeditions and the making of science.",
+   "draft": "science"
+  },
+  {
+   "code": "medicine_health",
+   "label": "Medicine and health",
+   "definition": "Disease, epidemics, medicine, healers, hospitals, public health, psychiatry and bodies.",
+   "draft": "medicine_health"
+  },
+  {
+   "code": "technology",
+   "label": "Technology",
+   "definition": "Machines, infrastructure, engineering, transport and communication systems.",
+   "draft": "technology"
+  },
+  {
+   "code": "education",
+   "label": "Education",
+   "definition": "Schools, universities, teachers, curricula, literacy and educational policy.",
+   "draft": "education"
+  },
+  {
+   "code": "law_crime",
+   "label": "Law and crime",
+   "definition": "Law, courts, legal institutions, legal thought, crime and criminal justice.",
+   "draft": "legal_crime (part)"
+  },
+  {
+   "code": "carceral_policing",
+   "label": "Carceral and policing",
+   "definition": "Police, prisons, punishment, asylums as confinement, surveillance and internment.",
+   "draft": "legal_crime (part)"
+  },
+  {
+   "code": "print_media",
+   "label": "Media, print and book history",
+   "definition": "Newspapers, books, publishing, reading, broadcasting, film and other media.",
+   "draft": "print_media"
+  },
+  {
+   "code": "art_visual",
+   "label": "Art, architecture and visual culture",
+   "definition": "Visual art, architecture, photography, images and design as historical subjects.",
+   "draft": "arts_performance (part)"
+  },
+  {
+   "code": "music_performance",
+   "label": "Music and performance",
+   "definition": "Music, theatre, dance, festivals and performance.",
+   "draft": "arts_performance (part)"
+  },
+  {
+   "code": "sport_leisure",
+   "label": "Sport and leisure",
+   "definition": "Sport, games, recreation, tourism and leisure.",
+   "draft": "sport_leisure"
+  },
+  {
+   "code": "memory_public",
+   "label": "Memory, heritage and public history",
+   "definition": "How the past is remembered: commemoration, monuments, museums, heritage, archives and public history.",
+   "draft": "memory_public"
+  },
+  {
+   "code": "historiography_theory",
+   "label": "Historiography and theory",
+   "definition": "The writing of history: historians, schools, method, teaching of history and philosophy of history.",
+   "draft": "historiography_theory"
+  },
+  {
+   "code": "digital_methods",
+   "label": "Digital methods",
+   "definition": "Digital, computational or quantitative-method history as the thesis's stated focus.",
+   "draft": "(new)"
+  },
+  {
+   "code": "disability",
+   "label": "Disability",
+   "definition": "Disabled people's lives, institutions for disability and the social meaning of impairment.",
+   "draft": "disability"
+  },
+  {
+   "code": "emotions",
+   "label": "Emotions",
+   "definition": "Feelings, emotional norms and emotional communities.",
+   "draft": "emotions"
+  },
+  {
+   "code": "material_consumption",
+   "label": "Food, material culture and consumption",
+   "definition": "Food and drink, objects, goods, shopping, consumers and fashion.",
+   "draft": "material_consumption"
+  },
+  {
+   "code": "maritime",
+   "label": "Maritime",
+   "definition": "Seas, ships, sailors, fishing, ports and maritime trade.",
+   "draft": "maritime"
+  },
+  {
+   "code": "borderlands",
+   "label": "Borderlands and frontiers",
+   "definition": "Borders, frontiers and borderland societies as the subject.",
+   "draft": "(new)"
+  },
+  {
+   "code": "nationalism",
+   "label": "Nationalism and nation-building",
+   "definition": "Nations and nationalism, national identity, nation-building and national movements.",
+   "draft": "nationalism_identity"
+  },
+  {
+   "code": "human_rights",
+   "label": "Human rights and humanitarianism",
+   "definition": "Rights claims, human rights movements, humanitarian aid and relief.",
+   "draft": "(new)"
+  },
+  {
+   "code": "violence_genocide",
+   "label": "Violence, genocide and the Holocaust",
+   "definition": "Holocaust, genocide, massacres, pogroms, terror, political and collective violence.",
+   "draft": "(v2)"
+  },
+  {
+   "code": "jewish_history",
+   "label": "Jewish history",
+   "definition": "Jews and Jewish communities, Judaism, antisemitism, Zionism.",
+   "draft": "(v2)"
+  },
+  {
+   "code": "not_determinable",
+   "label": "Not determinable",
+   "definition": "The title gives no subject that can be coded.",
+   "draft": "(v2, replaces other)"
+  }
+ ],
+ "dropped_from_draft": {
+  "global_transnational": "moved to the region facet (it describes scale/place, not theme)"
+ },
+ "confidence": [
+  "high",
+  "medium",
+  "low"
+ ],
+ "region_basis": [
+  {
+   "code": "named",
+   "label": "Named in title",
+   "definition": "A place in the coded region is named in the title."
+  },
+  {
+   "code": "inferred",
+   "label": "Inferred",
+   "definition": "Region inferred from a person, institution, event or language, or from the awarding country for an unnamed local subject."
+  },
+  {
+   "code": "not_determinable",
+   "label": "Not determinable",
+   "definition": "Region is not_determinable."
+  }
+ ],
+ "dropped_from_v1": {
+  "other": "never used in the pilot; replaced by not_determinable"
+ }
+}

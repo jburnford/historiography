@@ -1,0 +1,194 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "item",
+     "period",
+     "region",
+     "place",
+     "primary",
+     "secondary",
+     "confidence",
+     "uninformative"
+    ],
+    "properties": {
+     "item": {
+      "type": "string"
+     },
+     "period": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "ancient",
+        "medieval",
+        "early_modern",
+        "long_19th",
+        "c1914_1945",
+        "c1945_1990",
+        "since_1990",
+        "many_periods",
+        "not_determinable"
+       ]
+      }
+     },
+     "region": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "canada",
+        "united_states",
+        "britain_ireland",
+        "france",
+        "german_central_europe",
+        "low_countries_nordic",
+        "iberia",
+        "italy",
+        "greece_balkans",
+        "russia_eastern_europe",
+        "mediterranean",
+        "europe_general",
+        "mexico",
+        "spanish_america",
+        "brazil",
+        "caribbean",
+        "west_africa",
+        "central_east_africa",
+        "southern_africa",
+        "middle_east_north_africa",
+        "south_asia",
+        "east_asia",
+        "southeast_asia",
+        "oceania",
+        "atlantic_world",
+        "global_transnational",
+        "not_determinable"
+       ]
+      }
+     },
+     "place": {
+      "type": "string"
+     },
+     "primary": {
+      "type": "string",
+      "enum": [
+       "political",
+       "diplomatic_international",
+       "military",
+       "economic_business",
+       "labour",
+       "social",
+       "cultural",
+       "intellectual",
+       "religion",
+       "gender_women",
+       "sexuality_queer",
+       "family_childhood",
+       "race_ethnicity",
+       "slavery",
+       "indigenous",
+       "settler_colonialism",
+       "empire_colonial",
+       "migration_diaspora",
+       "urban",
+       "rural_agrarian",
+       "environmental",
+       "science",
+       "medicine_health",
+       "technology",
+       "education",
+       "law_crime",
+       "carceral_policing",
+       "print_media",
+       "art_visual",
+       "music_performance",
+       "sport_leisure",
+       "memory_public",
+       "historiography_theory",
+       "digital_methods",
+       "disability",
+       "emotions",
+       "material_consumption",
+       "maritime",
+       "borderlands",
+       "nationalism",
+       "human_rights",
+       "other"
+      ]
+     },
+     "secondary": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "political",
+        "diplomatic_international",
+        "military",
+        "economic_business",
+        "labour",
+        "social",
+        "cultural",
+        "intellectual",
+        "religion",
+        "gender_women",
+        "sexuality_queer",
+        "family_childhood",
+        "race_ethnicity",
+        "slavery",
+        "indigenous",
+        "settler_colonialism",
+        "empire_colonial",
+        "migration_diaspora",
+        "urban",
+        "rural_agrarian",
+        "environmental",
+        "science",
+        "medicine_health",
+        "technology",
+        "education",
+        "law_crime",
+        "carceral_policing",
+        "print_media",
+        "art_visual",
+        "music_performance",
+        "sport_leisure",
+        "memory_public",
+        "historiography_theory",
+        "digital_methods",
+        "disability",
+        "emotions",
+        "material_consumption",
+        "maritime",
+        "borderlands",
+        "nationalism",
+        "human_rights",
+        "other"
+       ]
+      }
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "uninformative": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}
